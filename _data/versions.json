@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-10T18:47:12.752Z",
+  "fetchedAt": "2026-12-10T19:19:21.855Z",
   "aielia": "0.3.15",
   "harness": "0.4.0",
   "runtime": "0.5.0",
   "react": "0.2.0",
   "canvas": "0.2.0",
-  "desktop": "0.1.13"
+  "desktop": "0.1.14"
 }
