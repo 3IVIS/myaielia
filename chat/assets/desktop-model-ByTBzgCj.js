@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/index-BCzwQRne.js","assets/index-DWE7C6dS.css"])))=>i.map(i=>d[i]);
+import{aj as t,ba as o}from"./index-BCzwQRne.js";async function n(a){const[{TauriClaudeCliLLMClient:i},{createTauriFetch:r}]=await Promise.all([t(()=>import("./index-BCzwQRne.js").then(e=>e.eN),__vite__mapDeps([0,1])),t(()=>import("./index-BCzwQRne.js").then(e=>e.eO),__vite__mapDeps([0,1]))]);return o(a,{fetchImpl:r({modelEndpoint:!0}),claudeCli:()=>new i})}export{n as d};
