@@ -1,75 +1,75 @@
 {
   "desktop": {
-    "tag": "desktop-v0.1.14",
-    "version": "0.1.14",
-    "releaseUrl": "https://github.com/3IVIS/buildaharness/releases/tag/desktop-v0.1.14",
+    "tag": "desktop-v0.1.15",
+    "version": "0.1.15",
+    "releaseUrl": "https://github.com/3IVIS/buildaharness/releases/tag/desktop-v0.1.15",
     "files": {
       "appimage": {
-        "name": "Aielia_0.1.14_amd64.AppImage",
-        "sizeMB": 83,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.14/Aielia_0.1.14_amd64.AppImage",
-        "size": 86968824
+        "name": "Aielia_0.1.15_amd64.AppImage",
+        "sizeMB": 84,
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.15/Aielia_0.1.15_amd64.AppImage",
+        "size": 87796216
       },
       "deb": {
-        "name": "Aielia_0.1.14_amd64.deb",
-        "sizeMB": 9,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.14/Aielia_0.1.14_amd64.deb",
-        "size": 9357298
+        "name": "Aielia_0.1.15_amd64.deb",
+        "sizeMB": 10,
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.15/Aielia_0.1.15_amd64.deb",
+        "size": 10135076
       },
       "dmg": {
-        "name": "Aielia_0.1.14_universal.dmg",
+        "name": "Aielia_0.1.15_universal.dmg",
         "sizeMB": 17,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.14/Aielia_0.1.14_universal.dmg",
-        "size": 17802816
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.15/Aielia_0.1.15_universal.dmg",
+        "size": 17414826
       },
       "exe": {
-        "name": "Aielia_0.1.14_x64-setup.exe",
+        "name": "Aielia_0.1.15_x64-setup.exe",
         "sizeMB": 6,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.14/Aielia_0.1.14_x64-setup.exe",
-        "size": 6338526
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.15/Aielia_0.1.15_x64-setup.exe",
+        "size": 6273278
       },
       "msi": {
-        "name": "Aielia_0.1.14_x64_en-US.msi",
+        "name": "Aielia_0.1.15_x64_en-US.msi",
         "sizeMB": 8,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.14/Aielia_0.1.14_x64_en-US.msi",
-        "size": 8544256
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.15/Aielia_0.1.15_x64_en-US.msi",
+        "size": 8294400
       },
       "rpm": {
-        "name": "Aielia-0.1.14-1.x86_64.rpm",
-        "sizeMB": 9,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.14/Aielia-0.1.14-1.x86_64.rpm",
-        "size": 9358243
+        "name": "Aielia-0.1.15-1.x86_64.rpm",
+        "sizeMB": 10,
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.15/Aielia-0.1.15-1.x86_64.rpm",
+        "size": 10134095
       }
     }
   },
   "cli": {
-    "tag": "aielia-v0.3.15",
-    "version": "0.3.15",
-    "releaseUrl": "https://github.com/3IVIS/buildaharness/releases/tag/aielia-v0.3.15",
+    "tag": "aielia-v0.3.16",
+    "version": "0.3.16",
+    "releaseUrl": "https://github.com/3IVIS/buildaharness/releases/tag/aielia-v0.3.16",
     "files": {
       "darwin_arm64": {
         "name": "aielia-darwin-arm64",
-        "sizeMB": 112,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.15/aielia-darwin-arm64",
-        "size": 117829120
+        "sizeMB": 113,
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.16/aielia-darwin-arm64",
+        "size": 118179552
       },
       "darwin_x64": {
         "name": "aielia-darwin-x64",
-        "sizeMB": 115,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.15/aielia-darwin-x64",
-        "size": 120930096
+        "sizeMB": 116,
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.16/aielia-darwin-x64",
+        "size": 121679120
       },
       "linux_x64": {
         "name": "aielia-linux-x64",
         "sizeMB": 125,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.15/aielia-linux-x64",
-        "size": 130616512
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.16/aielia-linux-x64",
+        "size": 130747584
       },
       "win32_x64": {
         "name": "aielia-win32-x64.exe",
         "sizeMB": 89,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.15/aielia-win32-x64.exe",
-        "size": 92896768
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.16/aielia-win32-x64.exe",
+        "size": 93500928
       }
     }
   }
