@@ -1,1 +1,0 @@
-const a=()=>({getSetting:async t=>{try{const e=localStorage.getItem(`aielia-email.${t}`);return e?JSON.parse(e):void 0}catch{return}},setSetting:async(t,e)=>{try{localStorage.setItem(`aielia-email.${t}`,JSON.stringify(e))}catch{}},removeSetting:async t=>{try{localStorage.removeItem(`aielia-email.${t}`)}catch{}}});export{a as localStorageSettings};
