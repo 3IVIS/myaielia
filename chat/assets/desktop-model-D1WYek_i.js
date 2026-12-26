@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/index-Damu7Mjn.js","assets/index-Bb6tBXOk.css"])))=>i.map(i=>d[i]);
+import{aj as t,ba as o}from"./index-Damu7Mjn.js";async function n(a){const[{TauriClaudeCliLLMClient:i},{createTauriFetch:r}]=await Promise.all([t(()=>import("./index-Damu7Mjn.js").then(e=>e.eQ),__vite__mapDeps([0,1])),t(()=>import("./index-Damu7Mjn.js").then(e=>e.eR),__vite__mapDeps([0,1]))]);return o(a,{fetchImpl:r({modelEndpoint:!0}),claudeCli:()=>new i})}export{n as d};
