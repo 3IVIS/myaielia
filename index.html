@@ -54,27 +54,27 @@
 <script>if(location.protocol==='http:'&&location.hostname==='myaielia.com'){location.replace('https://'+location.host+location.pathname+location.search+location.hash);}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aielia — Chat, Write and Email apps that ask before they act</title>
+<title>Aielia: chat, write, plan, routines and email apps that ask before they act</title>
 
-<meta name="description" content="Aielia Chat, Write and Email are open-source assistant apps, real-use-case harnesses built with the buildaharness framework. Anything that cannot be undone waits for your OK. Try it in your browser or install it.">
+<meta name="description" content="Five open-source AI apps for everyday work: chat, write, plan, routines and email. Open them in your browser with your own AI. No Aielia account. Alpha.">
 
 <link rel="canonical" href="https://myaielia.com/">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://myaielia.com/">
 <meta property="og:site_name" content="Aielia">
-<meta property="og:title" content="Aielia — Chat, Write and Email apps that ask before they act">
-<meta property="og:description" content="Aielia Chat, Write and Email are open-source assistant apps, real-use-case harnesses built with the buildaharness framework. Anything that cannot be undone waits for your OK. Try it in your browser or install it.">
+<meta property="og:title" content="Aielia: chat, write, plan, routines and email apps that ask before they act">
+<meta property="og:description" content="Five open-source AI apps for everyday work: chat, write, plan, routines and email. Open them in your browser with your own AI. No Aielia account. Alpha.">
 <meta property="og:image" content="https://myaielia.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Aielia — hand it real work. It stays in bounds and asks before it acts.">
+<meta property="og:image:alt" content="Aielia. An AI agent you can hand real work. A harness keeps it in bounds.">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Aielia — Chat, Write and Email apps that ask before they act">
-<meta name="twitter:description" content="Aielia Chat, Write and Email are open-source assistant apps, real-use-case harnesses built with the buildaharness framework. Anything that cannot be undone waits for your OK. Try it in your browser or install it.">
+<meta name="twitter:title" content="Aielia: chat, write, plan, routines and email apps that ask before they act">
+<meta name="twitter:description" content="Five open-source AI apps for everyday work: chat, write, plan, routines and email. Open them in your browser with your own AI. No Aielia account. Alpha.">
 <meta name="twitter:image" content="https://myaielia.com/og-image.png">
-<meta name="twitter:image:alt" content="Aielia — hand it real work. It stays in bounds and asks before it acts.">
+<meta name="twitter:image:alt" content="Aielia. An AI agent you can hand real work. A harness keeps it in bounds.">
 
 <meta property="og:locale" content="en_US">
 
@@ -103,15 +103,15 @@
       "applicationSubCategory": "AI assistant",
       "operatingSystem": "macOS, Linux, Windows, Web",
       "softwareVersion": "{{ site.data.versions.aielia }}",
-      "releaseNotes": "Open-source AI agent that takes on multi-step work while an 11-layer harness controls its tool use, beliefs, budget and recovery. CLI, browser, and desktop.",
+      "releaseNotes": "Five apps (chat, write, plan, routines, email) in the browser, plus a desktop app and a command line.",
       "datePublished": "2026-09-04",
-      "dateModified": "2026-09-21",
+      "dateModified": "2026-12-27",
       "url": "https://myaielia.com/",
       "downloadUrl": "https://www.npmjs.com/package/@buildaharness/aielia",
       "installUrl": "https://myaielia.com/try",
       "programmingLanguage": ["TypeScript"],
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
-      "description": "Aielia Chat, Write and Email are open-source assistant apps, real-use-case harnesses built with the buildaharness framework. Anything that cannot be undone waits for your OK. Try it in your browser or install it.",
+      "description": "Five open-source AI apps for everyday work: chat, write, plan, routines and email. Open them in your browser with your own AI. No Aielia account. Alpha.",
       "keywords": "controlled AI agent, AI agent harness, reliable AI assistant, open source AI assistant, OpenClaw alternative, Hermes Agent alternative",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "author": { "@id": "https://myaielia.com/#org" },
@@ -137,9 +137,9 @@
       "@id": "https://myaielia.com/#website",
       "name": "Aielia",
       "url": "https://myaielia.com/",
-      "dateModified": "2026-09-21",
+      "dateModified": "2026-12-27",
       "publisher": { "@id": "https://myaielia.com/#org" },
-      "description": "Open-source AI agent with a smart harness."
+      "description": "Open-source AI apps that ask before they act."
     }
   ]
 }
@@ -234,16 +234,8 @@ header{
 
 /* hero */
 
-.hero{
-  padding:72px 0 80px;
-}
-
-.hero-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:60px;
-  align-items:center;
-}
+.hero{padding:34px 0 36px;}
+.hero-head{display:grid;grid-template-columns:minmax(0,1fr) 132px;gap:32px;align-items:center;margin-bottom:26px;}
 
 .eyebrow{
   font-family:"IBM Plex Mono",monospace;
@@ -251,19 +243,18 @@ header{
   font-size:11px;
   letter-spacing:.16em;
   color:var(--accent-ink);
-  margin-bottom:26px;
+  margin-bottom:12px;
 }
 
 h1{
-  font-size:64px;
-  line-height:1.02;
+  font-size:54px;
+  line-height:1.05;
   letter-spacing:-.04em;
   font-weight:300;
-  margin:0 0 28px;
+  margin:0 0 12px;
 }
 
 h1 em{
-  white-space:nowrap;
   font-family:"Instrument Serif",serif;
   font-style:italic;
   color:var(--accent-ink);
@@ -271,93 +262,67 @@ h1 em{
 }
 
 .hero-sub{
-  font-size:22px;
+  font-size:19px;
   font-weight:300;
-  color:var(--ink);
-  letter-spacing:-.02em;
-  margin:0 0 20px;
-  line-height:1.3;
-}
-
-.lede{
-  font-size:18px;
   color:var(--ink-2);
-  max-width:620px;
-  margin-bottom:28px;
+  max-width:720px;
+  margin:0;
+  line-height:1.45;
 }
 
-.runtime-pills{
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-  margin-bottom:18px;
+.logo-pulse{display:flex;align-items:center;justify-content:center;}
+.logo-pulse canvas{display:block;width:100%;aspect-ratio:880/1016;}
+
+/* the five apps */
+.apps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0;}
+.apps li{display:flex;}
+.app{
+  flex:1;display:flex;flex-direction:column;gap:8px;
+  padding:18px;background:var(--paper);
+  border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:8px;
+  color:inherit;text-decoration:none;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.app:hover,.app:focus-visible{border-color:var(--accent);transform:translateY(-2px);}
+.app:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.app-name{font-family:"IBM Plex Mono",monospace;font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--ink-3);}
+.app h2{font-size:20px;font-weight:500;letter-spacing:-.01em;line-height:1.25;margin:0;}
+.app p{margin:0;font-size:14px;line-height:1.5;color:var(--ink-2);}
+.app .go{margin-top:auto;padding-top:6px;font-family:"IBM Plex Mono",monospace;font-size:11px;line-height:1.5;color:var(--accent-ink);}
+
+.hero-note{margin:18px 0 0;font-size:14.5px;color:var(--ink-2);}
+.hero-note a,.text a,.steps a,.card a{color:var(--accent-ink);}
+
+@media (prefers-reduced-motion:reduce){.app{transition:none;}.app:hover,.app:focus-visible{transform:none;}}
+
+@media(max-width:1100px){
+  .apps{grid-template-columns:repeat(6,minmax(0,1fr));}
+  .apps li{grid-column:span 2;}
+  .apps li:nth-child(n+4){grid-column:span 3;}
+}
+@media(max-width:700px){
+  .hero{padding:22px 0 28px;}
+  .hero-head{grid-template-columns:minmax(0,1fr) 56px;gap:12px;margin-bottom:16px;align-items:start;}
+  h1{font-size:33px;}
+  .hero-sub{font-size:15.5px;}
+  .apps{grid-template-columns:1fr 1fr;gap:8px;}
+  .apps li,.apps li:nth-child(n+4){grid-column:auto;}
+  .apps li:last-child{grid-column:1 / -1;}
+  .app{padding:10px 12px;gap:4px;border-top-width:2px;}
+  .app h2{font-size:16px;}
+  .app p{display:none;}
+  .app .go{padding-top:0;font-size:10.5px;}
 }
 
-.rt-pill{
-  padding:6px 12px;
-  border-radius:4px;
-  background:var(--green-tint);
-  color:var(--green);
-  border:1px solid oklch(.72 .09 148);
-  font-family:"IBM Plex Mono",monospace;
-  font-size:11px;
-}
-
-.hero-subnote{
-  font-family:"IBM Plex Mono",monospace;
-  font-size:11px;
-  text-transform:uppercase;
-  letter-spacing:.12em;
-  color:var(--ink-3);
-  margin-bottom:28px;
-}
-
-.cta-row{
-  display:flex;
-  align-items:center;
-  gap:18px;
-  flex-wrap:wrap;
-}
-
-.cta-note{
-  font-family:"IBM Plex Mono",monospace;
-  font-size:11px;
-  color:var(--ink-3);
-  text-transform:uppercase;
-  letter-spacing:.12em;
-}
-
-/* hero animation */
-
-.logo-pulse{
-  display:flex;
-  align-items:center;
-  justify-content:center;
-}
-
-.logo-pulse canvas{
-  display:block;
-  width:100%;
-  max-width:460px;
-  aspect-ratio:880/1016;
-}
-
-/* stacked layout: the mark stays beside the eyebrow and headline instead of dropping below the buttons */
-@media(max-width:980px){
-  .hero .hero-grid{
-    grid-template-columns:minmax(0,1fr) clamp(88px,20vw,168px);
-    column-gap:16px;
-    row-gap:0;
-  }
-  .hero-grid > div:first-child{display:contents}
-  .hero-grid .eyebrow{grid-column:1;grid-row:1}
-  .hero-grid h1{grid-column:1;grid-row:2;font-size:clamp(30px,8.4vw,48px)}
-  .hero-grid .logo-pulse{grid-column:2;grid-row:1 / span 2;align-self:start;min-width:0}
-  .hero-grid .logo-pulse canvas{max-width:none}
-  .hero-grid .hero-sub,
-  .hero-grid .lede,
-  .hero-grid .cta-row{grid-column:1 / -1}
-}
+/* start steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;margin:0 0 28px;padding:0;counter-reset:step;}
+.steps li{counter-increment:step;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:22px 24px;}
+.steps li::before{content:"Step " counter(step);display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--accent-ink);margin-bottom:8px;}
+.steps h3{margin:0 0 8px;font-size:19px;font-weight:500;}
+.steps p{margin:0;font-size:15px;color:var(--ink-2);}
+.text{font-size:14.5px;color:var(--ink-2);max-width:720px;margin:18px 0 0;}
+.btn-primary{background:var(--accent);border-color:var(--accent);}
+.btn-primary:hover{filter:brightness(1.1);}
 
 /* sections */
 
@@ -387,7 +352,7 @@ h1 em{
   flex-shrink:0;
 }
 
-h2{
+.section h2{
   font-size:40px;
   line-height:1.15;
   letter-spacing:-.03em;
@@ -396,7 +361,7 @@ h2{
   max-width:760px;
 }
 
-h2 em{
+.section h2 em{
   font-family:"Instrument Serif",serif;
   font-style:italic;
   color:var(--accent-ink);
@@ -413,7 +378,7 @@ h2 em{
 
 .cards{
   display:grid;
-  grid-template-columns:repeat(4,1fr);
+  grid-template-columns:repeat(2,1fr);
   border:1px solid var(--line);
   border-radius:6px;
   overflow:hidden;
@@ -425,33 +390,12 @@ h2 em{
   border-right:1px solid var(--line);
 }
 
-.card:last-child{
-  border-right:none;
-}
-
-.cards.cards-3{grid-template-columns:repeat(3,1fr)}
-.cards.cards-4{grid-template-columns:repeat(4,1fr)}
-.cards-4 .card{border-bottom:1px solid var(--line)}
-.cards-4 .card:nth-child(4n){border-right:none}
-.cards-4 .card:nth-last-child(-n+4){border-bottom:none}
-
-/* link cards: 4 columns, then 2, then 1 as the window narrows (same specificity as .cards.cards-4 so the later rule wins) */
-@media(max-width:1100px){
-  .cards.cards-4{grid-template-columns:repeat(2,1fr)}
-  .cards-4 .card{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .cards-4 .card:nth-child(2n){border-right:none}
-  .cards-4 .card:nth-last-child(-n+4){border-bottom:1px solid var(--line)}
-  .cards-4 .card:nth-last-child(-n+2){border-bottom:none}
-}
-@media(max-width:640px){
-  .cards.cards-4{grid-template-columns:1fr}
-  .cards-4 .card{border-right:none;border-bottom:1px solid var(--line)}
-  .cards-4 .card:nth-last-child(-n+4){border-bottom:1px solid var(--line)}
-  .cards-4 .card:last-child{border-bottom:none}
-}
-.cards-3 .card{border-bottom:1px solid var(--line)}
-.cards-3 .card:nth-child(3n){border-right:none}
-.cards-3 .card:nth-last-child(-n+3){border-bottom:none}
+.cards .card{border-bottom:1px solid var(--line)}
+.cards-2 .card:nth-child(2n){border-right:none}
+.cards-2 .card:nth-child(n+3){border-bottom:none}
+.cards.cards-six{grid-template-columns:repeat(3,1fr)}
+.cards-six .card:nth-child(3n){border-right:none}
+.cards-six .card:nth-child(n+4){border-bottom:none}
 
 .card h3{
   margin:0 0 12px;
@@ -509,434 +453,23 @@ h2 em{
   .card-link h3 span{transition:none;}
 }
 
-/* flow */
-
-.flow-grid{
-  display:grid;
-  grid-template-columns:1.2fr .8fr;
-  gap:22px;
-}
-
-.code-card{
-  border:1px solid var(--line);
-  border-radius:6px;
-  overflow:hidden;
-  background:var(--paper);
-}
-
-.code-bar{
-  padding:12px 16px;
-  border-bottom:1px solid var(--line);
-  background:var(--bg-2);
-  font-family:"IBM Plex Mono",monospace;
-  font-size:11px;
-  text-transform:uppercase;
-  letter-spacing:.12em;
-}
-
-pre{
-  margin:0;
-  padding:18px;
-  overflow:auto;
-  font-size:12px;
-  line-height:1.7;
-  font-family:"IBM Plex Mono",monospace;
-}
-
-.feature-box{
-  border:1px solid var(--line);
-  border-radius:6px;
-  background:var(--paper);
-  padding:24px;
-}
-
-.feature-box h3{
-  margin-top:0;
-  margin-bottom:20px;
-  font-size:20px;
-}
-
-.feature-list{
-  display:flex;
-  flex-direction:column;
-  gap:18px;
-}
-
-.feature-item strong{
-  display:flex;
-  align-items:center;
-  gap:8px;
-  margin-bottom:6px;
-}
-.feature-item strong::before{
-  content:"";
-  display:inline-block;
-  width:5px;
-  height:5px;
-  border-radius:50%;
-  background:var(--accent);
-  flex-shrink:0;
-}
-
-.feature-item p{
-  margin:0;
-  color:var(--ink-2);
-  font-size:15px;
-}
-
-/* runtimes */
-
-.runtime-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:16px;
-  margin-top:30px;
-}
-
-.runtime-card{
-  border:1px solid var(--line);
-  border-top:2px solid var(--accent);
-  border-radius:6px;
-  background:var(--paper);
-  padding:26px;
-}
-
-.runtime-card h3{
-  margin:0 0 10px;
-}
-
-.runtime-card p{
-  margin:0;
-  color:var(--ink-2);
-}
-
-/* section alternation */
-.section.alt{
-  background:var(--bg);
-}
-
-/* langfuse */
-
-.obs-box{
-  border:1px solid oklch(.78 .06 148);
-  border-left:3px solid var(--green);
-  border-radius:6px;
-  padding:32px;
-  background:var(--green-tint);
-}
-
-/* roadmap section */
-
-.roadmap-phases{
-  display:flex;
-  flex-wrap:wrap;
-  gap:7px;
-  margin-bottom:28px;
-}
-
-.phase-chip{
-  display:inline-flex;
-  align-items:center;
-  gap:7px;
-  padding:7px 13px;
-  border-radius:5px;
-  border:1px solid var(--line);
-  background:var(--paper);
-  font-family:"IBM Plex Mono",monospace;
-  font-size:11px;
-  color:var(--ink-2);
-}
-
-.phase-chip.active{
-  border-color:var(--accent);
-  background:oklch(.94 .02 268);
-  color:var(--accent-ink);
-}
-
-.phase-chip.done{
-  background:var(--green-tint);
-  border-color:oklch(.72 .09 148);
-  color:var(--green);
-}
-
-.phase-dot{
-  width:7px;
-  height:7px;
-  border-radius:50%;
-  flex-shrink:0;
-}
-
-.progress-bar-wrap{
-  height:4px;
-  background:var(--line);
-  border-radius:2px;
-  margin-bottom:28px;
-  overflow:hidden;
-}
-
-.progress-bar-fill{
-  height:100%;
-  border-radius:2px;
-  background:linear-gradient(90deg,var(--green),var(--accent));
-}
-
-.vision-box{
-  border:1px solid var(--line);
-  border-left:3px solid var(--accent);
-  border-radius:6px;
-  padding:26px 32px;
-  background:var(--paper);
-  margin-bottom:32px;
-}
-
-.harness-vs{
-  display:grid;
-  grid-template-columns:1fr auto 1fr;
-  gap:24px;
-  align-items:start;
-  margin-top:32px;
-}
-
-.hv-col{
-  border:1px solid var(--line);
-  border-radius:6px;
-  background:var(--paper);
-  padding:22px 24px;
-}
-
-.hv-label{
-  font-family:"IBM Plex Mono",monospace;
-  font-size:10px;
-  text-transform:uppercase;
-  letter-spacing:.14em;
-  color:var(--ink-3);
-  margin-bottom:14px;
-}
-
-.hv-layer{
-  display:flex;
-  align-items:center;
-  gap:9px;
-  padding:7px 10px;
-  border-radius:4px;
-  border:1px solid var(--line);
-  margin-bottom:5px;
-  font-size:12px;
-}
-
-.hv-dot{
-  width:6px;
-  height:6px;
-  border-radius:50%;
-  flex-shrink:0;
-}
-
-.hv-name{
-  font-weight:500;
-  font-size:12px;
-}
-
-.hv-sub{
-  font-size:11px;
-  color:var(--ink-3);
-  margin-left:auto;
-}
-
-/* composability diagram */
-
-.compose-diagram{
-  margin-bottom:36px;
-  border:1px solid var(--line);
-  border-radius:6px;
-  overflow:hidden;
-}
-
-.compose-top{
-  padding:11px 20px;
-  background:var(--bg-2);
-  border-bottom:1px solid var(--line);
-  font-family:"IBM Plex Mono",monospace;
-  font-size:10px;
-  text-transform:uppercase;
-  letter-spacing:.16em;
-  color:var(--ink-3);
-  text-align:center;
-}
-
-.compose-top b{
-  color:var(--ink-2);
-}
-
-.compose-cols{
-  display:grid;
-  grid-template-columns:1fr 28px 1fr;
-}
-
-.compose-col{
-  padding:16px 16px 18px;
-  background:var(--paper);
-  display:flex;
-  flex-direction:column;
-  align-items:stretch;
-}
-
-.compose-col-label{
-  font-family:"IBM Plex Mono",monospace;
-  font-size:9px;
-  text-transform:uppercase;
-  letter-spacing:.14em;
-  color:var(--ink-3);
-  text-align:center;
-  padding:4px 8px;
-  border-radius:3px;
-  background:var(--bg-2);
-  border:1px solid var(--line);
-  margin-bottom:10px;
-}
-
-.compose-col-label.full{
-  color:var(--accent-ink);
-  background:oklch(.94 .02 268);
-  border-color:oklch(.82 .04 268);
-}
-
-.cnode{
-  display:flex;
-  align-items:center;
-  gap:7px;
-  padding:5px 10px;
-  border-radius:4px;
-  border:1px solid var(--line);
-  background:var(--bg);
-  font-family:"IBM Plex Mono",monospace;
-  font-size:10px;
-  color:var(--ink);
-  flex-shrink:0;
-}
-
-.cnode-dot{
-  width:6px;
-  height:6px;
-  border-radius:50%;
-  flex-shrink:0;
-}
-
-.cnode-tag{
-  margin-left:auto;
-  font-size:8px;
-  color:var(--ink-3);
-  letter-spacing:.04em;
-  white-space:nowrap;
-}
-
-.cnode-opt{
-  opacity:.55;
-  border-style:dashed;
-}
-
-.cnode-pair{
-  display:flex;
-  gap:4px;
-}
-
-.cnode-pair .cnode{
-  flex:1;
-  min-width:0;
-}
-
-.carrow{
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  height:11px;
-  flex-shrink:0;
-  margin:1px 0;
-}
-
-.carrow::before{
-  content:"";
-  flex:1;
-  width:1px;
-  background:var(--line);
-}
-
-.carrow::after{
-  content:"";
-  border-left:3px solid transparent;
-  border-right:3px solid transparent;
-  border-top:4px solid var(--line);
-}
-
-.compose-sep{
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  background:var(--bg-2);
-  border-left:1px solid var(--line);
-  border-right:1px solid var(--line);
-  padding:12px 0;
-}
-
-.compose-sep-line{
-  flex:1;
-  width:1px;
-  background:var(--line);
-}
-
-.compose-sep-badge{
-  font-family:"IBM Plex Mono",monospace;
-  font-size:8px;
-  color:var(--ink-3);
-  border:1px solid var(--line);
-  border-radius:3px;
-  padding:3px 5px;
-  background:var(--paper);
-  line-height:1;
-  margin:4px 0;
-}
-
-.compose-bottom{
-  padding:9px 20px;
-  background:var(--bg-2);
-  border-top:1px solid var(--line);
-  font-family:"IBM Plex Mono",monospace;
-  font-size:9.5px;
-  color:var(--ink-3);
-  text-align:center;
-  letter-spacing:.05em;
-}
-
 /* mobile */
 
 @media(max-width:980px){
-
-  .hero-grid,
-  .flow-grid,
-  .cards,
-  .runtime-grid,
-  .harness-vs,
-  .compose-cols{
-    grid-template-columns:1fr;
-  }
-
-  .cards-3 .card{border-right:none;border-bottom:1px solid var(--line)}
-  .cards-3 .card:last-child{border-bottom:none}
-
-  .compose-sep{
-    display:none;
-  }
-
-  h1{
-    font-size:48px;
-  }
-
-  h2{
-    font-size:32px;
-  }
-
-  .wrap{
-    padding:0 22px;
-  }
+  .steps{grid-template-columns:1fr;}
+  .section h2{font-size:32px;}
+  h1{font-size:44px;}
+  .wrap{padding:0 22px;}
+}
+@media(max-width:700px){
+  h1{font-size:33px;}
+}
+@media(max-width:760px){
+  .section{padding:48px 0;}
+  .cards,.cards.cards-six{grid-template-columns:1fr}
+  .cards .card{border-right:none}
+  .cards-2 .card:nth-child(n+3),.cards-six .card:nth-child(n+4){border-bottom:1px solid var(--line)}
+  .cards .card:last-child{border-bottom:none !important}
 }
 </style>
 <link rel="stylesheet" href="/assets/slides.css?v=3">
@@ -947,72 +480,110 @@ pre{
 
 {% include header.html %}
 
-<section class="hero">
+<main>
 
-  <div class="wrap hero-grid">
+<section class="hero" id="apps">
 
-    <div>
+  <div class="wrap">
 
-      <div class="eyebrow">
-        OPEN SOURCE · APACHE 2.0 · PUBLIC ALPHA
+    <div class="hero-head">
+      <div>
+        <div class="eyebrow">Open source · Alpha</div>
+        <h1>AI help that <em>asks before it acts.</em></h1>
+        <p class="hero-sub">Five apps for everyday work. Open one in your browser and connect your own AI. There is no Aielia account.</p>
       </div>
-
-      <h1>
-        Three apps that <em>ask before they act.</em>
-      </h1>
-
-      <p class="hero-sub">
-        Aielia Chat, Write and Email are real-use-case harnesses built with the open-source
-        buildaharness framework. Anything that can't be undone waits for your OK.
-      </p>
-
-      <div class="cta-row">
-        <a class="btn" href="/install">Install →</a>
-        <a class="btn" href="/try" style="background:transparent;color:var(--ink);border-color:var(--line);">Try it in your browser · bring your own key</a>
+      <div class="logo-pulse">
+        <canvas id="logo-pulse" role="img" aria-label="The Aielia circuit mark, with waves of light spreading outward from its centre."></canvas>
       </div>
-
     </div>
 
-    <div class="logo-pulse">
-      <canvas id="logo-pulse" role="img" aria-label="The Aielia circuit mark, with waves of light spreading outward from its centre like a thought forming."></canvas>
-    </div>
+    <ul class="apps">
+      <li><a class="app" href="/chat/">
+        <span class="app-name">Chat</span>
+        <h2>Get a job done</h2>
+        <p>Research a list, sharpen a message, weigh up two options.</p>
+        <span class="go">Needs your AI →</span>
+      </a></li>
+      <li><a class="app" href="/write/">
+        <span class="app-name">Write</span>
+        <h2>Write an article</h2>
+        <p>Accept or reject suggestions, and keep claims tied to sources.</p>
+        <span class="go">Try a sample →</span>
+      </a></li>
+      <li><a class="app" href="/plan/">
+        <span class="app-name">Plan</span>
+        <h2>Plan a project</h2>
+        <p>Tasks, dates and dependencies, as a list, timeline or graph.</p>
+        <span class="go">Try a sample →</span>
+      </a></li>
+      <li><a class="app" href="/routines/">
+        <span class="app-name">Routines</span>
+        <h2>Repeat a chore</h2>
+        <p>Build scheduled steps here. They run from your computer.</p>
+        <span class="go">Try a sample →</span>
+      </a></li>
+      <li><a class="app" href="https://email.myaielia.com/">
+        <span class="app-name">Email</span>
+        <h2>Tidy your inbox</h2>
+        <p>Drafts, to-dos and filing. Your own mail needs the desktop app.</p>
+        <span class="go">Try a sample →</span>
+      </a></li>
+    </ul>
+
+    <p class="hero-note">Would you rather run it on your own computer? <a href="/install">Install the desktop app or the command line</a>.</p>
 
   </div>
 
 </section>
 
-<section class="section" id="apps">
+<section class="section alt" id="start">
 
   <div class="wrap">
 
-    <div class="section-eyebrow">
-      THREE APPS, ONE FRAMEWORK
+    <div class="section-eyebrow">HOW TO START</div>
+
+    <h2>Your first job, <em>in three steps.</em></h2>
+
+    <ol class="steps">
+      <li><h3>Open an app</h3><p>It runs in the browser, so there is nothing to download. Write, Plan, Routines and Email open on a sample you can explore straight away.</p></li>
+      <li><h3>Connect your AI</h3><p>Paste a key from OpenRouter, Anthropic, OpenAI or DeepSeek. Chat can also use a model running on your own computer. <a href="/setup-openrouter">Get a key with a spending limit →</a></p></li>
+      <li><h3>Say what you need</h3><p>Use plain words. For example: “Compare these two offers and draft a polite no to the one I should turn down.”</p></li>
+    </ol>
+
+    <a class="btn btn-primary" href="/chat/">Open Aielia Chat →</a>
+
+    <p class="text">Aielia is free and open source (Apache 2.0). Your AI provider may charge you for what you use. This is an alpha, so expect rough edges. The web apps get new things first, so the <a href="/install">desktop app and command line</a> may not have all of them yet.</p>
+
+  </div>
+
+</section>
+
+<section class="section" id="control">
+
+  <div class="wrap">
+
+    <div class="section-eyebrow">YOU STAY IN CHARGE</div>
+
+    <h2>Helpful, <em>not headstrong.</em></h2>
+
+    <div class="cards cards-2">
+      <div class="card">
+        <h3>It asks first</h3>
+        <p>On your computer, Chat shows you a file change or a command before it runs. Write only suggests edits. Email waits for your OK before sending. So do Routines, unless you let one send by itself.</p>
+      </div>
+      <div class="card">
+        <h3>Your data stays close</h3>
+        <p>What you make is kept in your browser or on your computer. Messages go to the AI provider you chose. In the browser, web search and page reading pass through a small 3IVIS proxy. <a href="/privacy.html">Privacy policy</a></p>
+      </div>
+      <div class="card">
+        <h3>Your work comes with you</h3>
+        <p>Save your work from the web apps as PDF, Word, a web page or Markdown. Bring in saved chats, saved mail files, and PDF or Word articles.</p>
+      </div>
+      <div class="card">
+        <h3>It shows what it checked</h3>
+        <p>In Chat, an answer that used web pages or files can show what it was based on and whether it was verified. A check by AI is not a guarantee. <a href="/how-it-works">How Chat works</a></p>
+      </div>
     </div>
-
-    <h2>
-      Real harnesses for real jobs, <em>built with buildaharness.</em>
-    </h2>
-
-    <div class="cards cards-3">
-      <a class="card card-link" href="/try">
-        <h3>Aielia Chat <span aria-hidden="true">→</span></h3>
-        <p><strong>Available.</strong> A general assistant for multi-step work: research across a list, working through your files, drafting messages. Browser, terminal and desktop.</p>
-      </a>
-      <a class="card card-link" href="/write">
-        <h3>Aielia Write <span aria-hidden="true">→</span></h3>
-        <p><strong>Alpha.</strong> Write an article with the assistant beside you. It tracks claims and their sources, and changes the text only as suggestions you accept.</p>
-      </a>
-      <a class="card card-link" href="https://buildaharness.com/apps">
-        <h3>Aielia Email <span aria-hidden="true">→</span></h3>
-        <p><strong>In development.</strong> Review, to-dos and filing for a mailbox, with sending staged for approval.</p>
-      </a>
-    </div>
-
-    <p class="explore-note">
-      All three are assembled from the same open libraries you can install.
-      <a href="https://buildaharness.com/apps">How each app is built →</a>
-      · <a href="https://buildaharness.com/libraries">The libraries →</a>
-    </p>
 
   </div>
 
@@ -1023,14 +594,16 @@ pre{
   <div class="wrap">
 
     <div class="section-eyebrow">
-      WHAT IT DOES
+      UNDER THE HOOD OF AIELIA CHAT
     </div>
 
     <h2>
       The model suggests. <em>The harness decides.</em>
     </h2>
 
-    <div class="stepper" data-stepper data-effect="slide" data-interval="5000" data-label="Feature" aria-label="What Aielia and its harness do"><ol class="st-slides"><li class="st-slide"><div class="st-n">Planning</div><h3 class="st-big">Big requests become small, checked steps.</h3><p class="st-small">Ask for several things and it splits them into a short plan, with the safety rules applied to every step. Want to see the plan first? Plan mode (off by default) drafts one and runs nothing until you approve it. <a href="/how-it-works#design">How a message is handled →</a></p></li><li class="st-slide"><div class="st-n">Right-sized checks</div><h3 class="st-big">The checks scale to the task.</h3><p class="st-small">A plain fact question is answered straight away. A real task runs through all eleven layers of the harness, from understanding the request to a final review. <a href="/harness-architecture">The eleven layers →</a></p></li><li class="st-slide"><div class="st-n">Customizable</div><h3 class="st-big">You get to choose which layers should run.</h3><p class="st-small">Switch any reasoning layer on or off, with <code>/layers</code> in the terminal or in Settings in the desktop app. The core layers always stay on. <a href="/how-it-works#layers">See the layers →</a></p></li><li class="st-slide"><div class="st-n">Adaptive mode · experimental</div><h3 class="st-big">The harness can pick its own layers for each turn.</h3><p class="st-small">The harness can decide which layers to run, to get the best balance of cost and benefit. It is off by default for now, as we keep fine-tuning it. <a href="/harness-evaluation">How we test it →</a></p></li><li class="st-slide"><div class="st-n">Goals and next steps</div><h3 class="st-big">Every goal keeps its own thread.</h3><p class="st-small">Aielia tracks each goal separately across the conversation. After a reply it can suggest up to three next steps. <a href="/harness-architecture#around-the-loop">How goals are tracked →</a></p></li><li class="st-slide"><div class="st-n">Steering</div><h3 class="st-big">Change your mind mid-task.</h3><p class="st-small">Send a message while it is still working and it absorbs it into the job in progress.</p></li><li class="st-slide"><div class="st-n">When it gets stuck</div><h3 class="st-big">A supervisor steps in when it stalls.</h3><p class="st-small">If a job stops making progress, one bounded call picks a way out: change direction, look at it differently, gather more facts, or stop. <a href="/harness-architecture#around-the-loop">See the supervisor →</a></p></li><li class="st-slide"><div class="st-n">Lists of work</div><h3 class="st-big">It works through lists one item at a time.</h3><p class="st-small">Each item gets its own search and its own limit, so one dead end can't use up the effort for the rest. The reply says which items it found, which it couldn't, and which it ran out of effort on.</p></li><li class="st-slide"><div class="st-n">Whether it's right</div><h3 class="st-big">Answers are reviewed before you see them.</h3><p class="st-small">Replies get a review and a partial fact-check (2 of 9 checks run in chat today). Answers that used tools show their evidence and a label: verified, unverified, contradicted, or no evidence.</p></li><li class="st-slide"><div class="st-n">What can't be undone</div><h3 class="st-big">Changing files, running commands and sending email wait for your OK.</h3><p class="st-small">They're shown to you first and only happen after you approve (unless you opt out).</p></li></ol></div>
+    <p class="section-lede">A “harness” is a set of checks around the AI model. The model can only suggest; the harness decides what actually happens.</p>
+
+    <div class="stepper" data-stepper data-effect="slide" data-interval="5000" data-label="Feature" aria-label="What Aielia Chat and its harness do"><ol class="st-slides"><li class="st-slide"><div class="st-n">Planning</div><h3 class="st-big">See the plan before it starts.</h3><p class="st-small">Turn on plan mode (it is off by default) and Aielia drafts a plan for a bigger request and runs nothing until you approve it. <a href="/how-it-works#design">How a message is handled →</a></p></li><li class="st-slide"><div class="st-n">Right-sized checks</div><h3 class="st-big">The checks scale to the task.</h3><p class="st-small">A plain fact question is answered straight away. A real task goes through the harness’s eleven layers, from understanding the request to a final review. <a href="/harness-architecture">The eleven layers →</a></p></li><li class="st-slide"><div class="st-n">Customizable</div><h3 class="st-big">You get to choose which layers should run.</h3><p class="st-small">Switch any reasoning layer on or off, with <code>/layers</code> in the terminal or in Settings in the app. Approval for risky actions is locked on. <a href="/how-it-works#layers">See the layers →</a></p></li><li class="st-slide"><div class="st-n">Adaptive mode · experimental</div><h3 class="st-big">The harness can pick its own layers for each turn.</h3><p class="st-small">The harness can decide which layers to run, to get the best balance of cost and benefit. It is off by default for now, as we keep fine-tuning it. <a href="/harness-evaluation">How we test it →</a></p></li><li class="st-slide"><div class="st-n">Goals and next steps</div><h3 class="st-big">Every goal keeps its own thread.</h3><p class="st-small">Aielia tracks each goal separately across the conversation. After a reply it can suggest up to three next steps. <a href="/harness-architecture#around-the-loop">How goals are tracked →</a></p></li><li class="st-slide"><div class="st-n">Steering</div><h3 class="st-big">Change your mind mid-task.</h3><p class="st-small">Send a message while it is still working and it absorbs it into the job in progress.</p></li><li class="st-slide"><div class="st-n">When it gets stuck</div><h3 class="st-big">A supervisor steps in when it stalls.</h3><p class="st-small">If a job stops making progress, one bounded call picks a way out: change direction, look at it differently, gather more facts, or stop. <a href="/harness-architecture#around-the-loop">See the supervisor →</a></p></li><li class="st-slide"><div class="st-n">Lists of work</div><h3 class="st-big">It works through lists one item at a time.</h3><p class="st-small">Each item gets its own search and its own limit, so one dead end can't use up the effort for the rest. The reply says which items it found, which it couldn't, and which it ran out of effort on.</p></li><li class="st-slide"><div class="st-n">Whether it's right</div><h3 class="st-big">Answers are reviewed before you see them.</h3><p class="st-small">Replies get a review and a partial fact-check (2 of 9 checks run in chat today). Answers that used tools show their evidence and a label: verified, unverified, contradicted, or no evidence.</p></li><li class="st-slide"><div class="st-n">What can't be undone</div><h3 class="st-big">Changing files, running commands and sending email wait for your OK.</h3><p class="st-small">They're shown to you first and only happen after you approve (unless you opt out).</p></li></ol></div>
 
   </div>
 
@@ -1040,18 +613,14 @@ pre{
 
   <div class="wrap">
 
-    <div class="cards cards-4">
-      <a class="card card-link" href="/try">
-        <h3>Try it <span aria-hidden="true">→</span></h3>
-        <p>Chat, or write an article (alpha), in your browser with your own API key. Nothing to install.</p>
-      </a>
-      <a class="card card-link" href="/install">
-        <h3>Install <span aria-hidden="true">→</span></h3>
-        <p>Terminal, desktop app, or one command.</p>
-      </a>
+    <div class="section-eyebrow">FOR THE CURIOUS</div>
+
+    <h2>See how it is <em>put together.</em></h2>
+
+    <div class="cards cards-six">
       <a class="card card-link" href="/how-it-works">
         <h3>How it works <span aria-hidden="true">→</span></h3>
-        <p>How the harness controls the agent, step by step.</p>
+        <p>How Chat handles a message, step by step.</p>
       </a>
       <a class="card card-link" href="/harness-architecture">
         <h3>Architecture <span aria-hidden="true">→</span></h3>
@@ -1059,7 +628,7 @@ pre{
       </a>
       <a class="card card-link" href="/harness-faceoff">
         <h3>Faceoff <span aria-hidden="true">→</span></h3>
-        <p>Six agents, sixteen tasks, side by side.</p>
+        <p>Six coding agents, sixteen tasks, side by side.</p>
       </a>
       <a class="card card-link" href="/harness-comparison">
         <h3>Comparison <span aria-hidden="true">→</span></h3>
@@ -1067,21 +636,19 @@ pre{
       </a>
       <a class="card card-link" href="/harness-evaluation">
         <h3>Evaluation <span aria-hidden="true">→</span></h3>
-        <p>We measure whether our own features work.</p>
+        <p>How we measure our own features.</p>
       </a>
       <a class="card card-link" href="https://buildaharness.com/what-we-are-building">
         <h3>Build your own <span aria-hidden="true">↗</span></h3>
-        <p>What we are building, and the open parts you can use today.</p>
+        <p>The open parts Aielia is made from, at buildaharness.com.</p>
       </a>
     </div>
-
-    <p class="explore-note">
-      Public alpha, so expect rough edges
-    </p>
 
   </div>
 
 </section>
+
+</main>
 
 {% include footer.html %}
 
