@@ -1,8 +1,22 @@
 # Aielia
 
-> Open-source AI assistant apps built with the buildaharness framework (https://buildaharness.com): Aielia Chat (available), Aielia Write (alpha) and Aielia Email (in development), each a real-use-case harness assembled from the same open TypeScript libraries (approval, undo, spend caps, untrusted-content handling, memory, verification). Anything that can't be undone waits for your approval. Apache 2.0, made by 3IVIS.
+> Open-source AI assistant from 3IVIS (Apache 2.0, public alpha). Five apps in the browser: Chat, Write, Plan, Routines and Email. You bring your own AI: a provider key or a model server on your own computer. There is no Aielia account. Changes wait for your approval.
 
-Aielia (`@buildaharness/aielia` on npm) is a general-purpose, everyday-use AI agent you can hand real, multi-step work to. Use it in a browser tab (https://myaielia.com/try — choose Aielia Chat, or Aielia Write for articles (alpha); bring your own model key, nothing to install), in a terminal (install with `curl -fsSL https://myaielia.com/install.sh | sh`, or `irm https://myaielia.com/install.ps1 | iex` on Windows; or run `npx @buildaharness/aielia` if you have Node), or as a native desktop app. All three front ends share one assistant class and one harness; they differ only in the storage backend (filesystem for CLI/desktop, IndexedDB for the browser). It is an early-stage public alpha (v0.3.x), not an audited security product.
+## The apps
+
+- Chat (https://myaielia.com/chat/): hand it a job that takes several steps.
+- Write (https://myaielia.com/write/): write an article with claims tracked against their sources; changes arrive as suggestions you accept.
+- Plan (https://myaielia.com/plan/): a plan of tasks with dependencies, dates and a timeline, edited by hand or by chat.
+- Routines (https://myaielia.com/routines/): tasks made of fixed steps that run on a schedule. A web page cannot run them on schedule; that needs the desktop app or the command line daemon.
+- Email (https://email.myaielia.com): the web version shows a sample mailbox only. The desktop app can read mail on a Mac (Apple Mail) or sign in over IMAP with an app password.
+
+## Ways to run it
+
+- Browser: nothing to install. https://myaielia.com/try offers Chat or Write; the menu beside the title opens the others.
+- Terminal: `curl -fsSL https://myaielia.com/install.sh | sh` (macOS, Linux), `irm https://myaielia.com/install.ps1 | iex` (Windows), or `npx @buildaharness/aielia` with Node.
+- Desktop app: macOS, Windows and Linux. The builds are not code-signed yet.
+
+The web apps are updated more often than the desktop and terminal downloads, so the newest features appear in the browser first. The package is `@buildaharness/aielia` on npm (v0.3.x). It is not an audited security product.
 
 ## What the harness controls
 
@@ -15,13 +29,13 @@ The harness is the process every model call goes through on every real turn, so 
 - **What happens when it goes wrong.** Failures are classified and met with a recovery strategy; the harness checkpoints mid-turn, so a crash resumes the interrupted turn instead of restarting it.
 - **What can't be undone.** `write_file`, `run_shell_command`, and `send_email` stage the exact action as a pending proposal and apply only on explicit approval with the matching pending-action ID (an opt-in `dangerouslySkipPermissions` setting, off by default, removes the prompt). One classification call every turn also flags consequential messages (send, delete, pay, post) in any language before the harness or any tool runs (one short classification call is spent); a classifier error resolves to "requires approval", never to low-risk.
 
-Shell access is opt-in and off by default; file tools are limited to one workspace folder with every change approved. Both exist only in the CLI and desktop app; email sending exists only in the CLI. The browser build is chat-only. Web search needs your own search key.
+Shell access is opt-in and off by default; file tools are limited to one workspace folder with every change approved. Both exist only in the CLI and desktop app; the browser apps cannot touch your files or run commands. Web search needs your own Brave Search key.
 
 ## Pages
 
 - [How it works](https://myaielia.com/how-it-works): the eleven layers applied to a chat message, the risk gate, the trust boundary, crash resume, the three front ends, and every way to run it.
-- [Install](https://myaielia.com/install): CLI, desktop and browser setup on macOS, Windows and Linux, including how to open the unsigned builds and verify checksums.
-- [Try it in your browser](https://myaielia.com/try): choose the hosted browser version of Aielia: Aielia Chat (https://myaielia.com/chat) for multi-step jobs, or Aielia Write (https://myaielia.com/write, alpha) for writing an article with claims checked against their sources. Bring your own API key; it stays in your browser.
+- [Install](https://myaielia.com/install): CLI, desktop and browser setup on macOS, Windows and Linux, including how to open the unsigned builds and check a download.
+- [Try it in your browser](https://myaielia.com/try): choose Aielia Chat for multi-step jobs or Aielia Write for an article. Bring your own API key; it stays in your browser.
 - [Set up OpenRouter](https://myaielia.com/setup-openrouter): get a model key, add prepaid credit and cap what the key can spend, in seven steps.
 - [Set up Brave Search](https://myaielia.com/setup-brave-search): get a search key and set a monthly usage limit so Aielia can find sources online, in seven steps.
 - [Harness comparison](https://myaielia.com/harness-comparison): Claude Code, Codex CLI, Cline, Hermes Agent, Kilo Code, OpenClaw and Pi compared layer by layer against a harness-first assistant, including what each one lacks (Pi is minimal by design), with references.
@@ -31,7 +45,7 @@ Shell access is opt-in and off by default; file tools are limited to one workspa
 
 ## Accounts, keys, and privacy
 
-There is no Aielia account. You bring your own key (Anthropic, OpenAI, OpenRouter). Keys are stored in plaintext — `localStorage` in the browser build, a local JSON config file for the CLI. The desktop app stores the model API key in the OS keychain instead (macOS Keychain; Linux Secret Service via secret-tool; a DPAPI-protected file on Windows).
+There is no Aielia account. You bring your own key (OpenRouter, Anthropic, OpenAI, DeepSeek) or a local model server. The browser stores keys in plain text unless you lock them with a passphrase; the CLI stores them in a plain local JSON file. The desktop app keeps them in the OS keychain (macOS Keychain; Linux Secret Service via secret-tool; a DPAPI-protected file on Windows). Web searches and page reads from the browser apps go through a proxy run by 3IVIS.
 
 ## For developers
 

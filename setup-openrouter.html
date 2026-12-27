@@ -419,7 +419,7 @@ pre{
 <section class="page-hero">
   <div class="wrap">
     <h1>Set up <em>OpenRouter</em></h1>
-    <p class="hero-lede">One key gives Aielia access to many AI models. Seven steps, about five minutes, with a spending limit so it can never cost more than you decide.</p>
+    <p class="hero-lede">One key gives Aielia access to many AI models. Seven steps, about five minutes, with a spending limit so you decide the most it can cost.</p>
   </div>
 </section>
 
@@ -427,12 +427,12 @@ pre{
   <div class="wrap">
     <ol class="steps">
       <li><h3>Create your account</h3><p>Go to <a href="https://openrouter.ai" target="_blank" rel="noopener">openrouter.ai</a> and choose <strong>Sign in</strong>. Sign up with Google, GitHub or email.</p></li>
-      <li class="guard"><h3>Add a little credit</h3><p>Open <a href="https://openrouter.ai/settings/credits" target="_blank" rel="noopener">openrouter.ai/settings/credits</a>, click <strong>Add credits</strong> and buy $5 to $10.</p><p class="tip">Credit is prepaid, so Aielia can never spend more than you have added. Leave <strong>Auto Top-Up</strong> off, which is its default.</p></li>
+      <li class="guard"><h3>Add a little credit</h3><p>Open <a href="https://openrouter.ai/settings/credits" target="_blank" rel="noopener">openrouter.ai/settings/credits</a>, click <strong>Add credits</strong> and buy $5 to $10.</p><p class="tip">Credit is prepaid, so spending stops when it runs out. Leave <strong>Auto Top-Up</strong> off. OpenRouter adds a fee at checkout (by card, 5.5% with a minimum of $0.80, when last checked), and says it may expire credit left unused for a year.</p></li>
       <li><h3>Create a key</h3><p>Open <a href="https://openrouter.ai/workspaces/default/keys" target="_blank" rel="noopener">openrouter.ai/workspaces/default/keys</a>, or choose <strong>Keys</strong> in the dashboard menu, and click <strong>+ New key</strong>. Name it <strong>Aielia</strong> and choose an <strong>Expiration</strong>.</p></li>
       <li class="guard"><h3>Set the key’s spending limit</h3><p>Under <strong>Key limit</strong>, open the <strong>Credit limit</strong> list and choose <strong>Custom amount</strong>, then type <strong>5</strong>. Set <strong>Reset limit every…</strong> to a month, then click <strong>Create</strong>.</p><p class="tip">The list also offers $50, $250 and $1,000. Do not choose <strong>No limit</strong>. When the limit is reached, requests with this key stop until it resets or you raise it.</p></li>
       <li><h3>Copy the key</h3><p>The key starts with <code>sk-or-v1-</code>. Copy it now and keep it private. Anyone who has it can spend your credit.</p></li>
       <li class="guard"><h3>Optional: add a guardrail</h3><p>Choose <strong>Guardrails</strong> in the menu and click <strong>+ New guardrail</strong>. Pick <strong>Budget</strong> and continue. Name it, fill in <strong>Credit Limit (USD)</strong> and <strong>Reset limit every…</strong>, continue, then assign it to your key.</p><p class="tip">This is an extra cap on top of step 4, so you can skip it.</p></li>
-      <li><h3>Paste the key into Aielia</h3><p>In Aielia open <strong>Settings</strong>, set the provider to <strong>OpenRouter</strong>, paste the key into <strong>API key</strong> and save. Send a message to check it works.</p><p class="tip">Aielia keeps the key in your browser or on your computer and has no account of its own.</p></li>
+      <li><h3>Paste the key into Aielia</h3><p>In Aielia open <strong>Settings</strong>, choose <strong>OpenRouter</strong> as the provider (the chat app calls the field <strong>LLM backend</strong>), paste the key into <strong>API key</strong> and save. In the terminal, the first launch asks for it. Send a message to check it works.</p><p class="tip">Aielia keeps the key in your browser or on your computer and has no account of its own.</p></li>
     </ol>
     <p class="guide-note">Checked in the OpenRouter dashboard in November 2026. Button names can change; the idea stays the same: prepaid credit plus a limit on the key. Check your balance any time at <a href="https://openrouter.ai/settings/credits" target="_blank" rel="noopener">openrouter.ai/settings/credits</a>.</p>
     <p class="guide-other">Want Aielia to search the web for sources too? <a href="/setup-brave-search">Set up Brave Search →</a></p>

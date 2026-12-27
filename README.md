@@ -18,16 +18,19 @@ Static site for **Aielia**, the open-source AI agent you can hand real work to �
 | `install.sh`, `install.ps1`, `aielia-latest.json` | Installers and the product-scoped update manifest (produced by `scripts/generate-aielia-manifest.mjs` in the product repo) |
 | `_includes/` | Shared header and footer templates |
 | `try/` | `/try` — a short page that lets a visitor choose Aielia Chat (`/chat`) or Aielia Write (`/write`). Hand-written |
+| `setup-openrouter.html`, `setup-brave-search.html` | Step-by-step key guides; the apps link to them |
 | `chat/` | `/chat` — the hosted browser build of the chat. **Generated** — see below |
-| `write/` | `/write` — the hosted browser build of Aielia Write (alpha). **Generated**, deployed by hand — see below |
-| `privacy.html`, `impressum.html` | Legal pages (same controller as buildaharness.com) |
+| `write/`, `plan/`, `routines/` | `/write`, `/plan`, `/routines` — hosted browser builds of the other apps. **Generated** — see below |
+| `email/` | A redirect to https://email.myaielia.com (built into the separate `3IVIS/myaielia-email` repo) |
+| `terms.html`, `privacy.html`, `impressum.html` | Legal pages (same controller as buildaharness.com) |
 | `llms.txt`, `sitemap.xml`, `robots.txt` | Crawler / LLM discovery |
 
-## `/chat` and `/write` are build artifacts
+## The app folders are build artifacts
 
-Don't edit `chat/` by hand. It is the `packages/chat-ui` build from the product repo,
-pushed here by that repo's `.github/workflows/deploy-chat-ui.yml`. `write/` is the Aielia Write
-build of the same package, pushed by `deploy-write.yml`, which runs only when started by hand.
+Don't edit `chat/`, `write/`, `plan/` or `routines/` by hand. Each is a build of `packages/chat-ui` from the product
+repo, pushed here by that repo's `.github/workflows/deploy-chat-ui.yml`, `deploy-write.yml`, `deploy-plan.yml` and
+`deploy-routines.yml`. `_data/*.json`, `aielia-latest.json`, `install.sh` and `install.ps1` are refreshed by this repo's
+`fetch-versions.yml`; change the installers in the product repo (`packages/aielia`).
 
 ## `harness-evaluation/` is generated
 
