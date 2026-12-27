@@ -3,6 +3,9 @@
 > **Research notes.** Background for the layer-by-layer mapping on
 > [myaielia.com/harness-comparison](https://myaielia.com/harness-comparison),
 > which is the canonical, maintained version — figures there take precedence over this file.
+>
+> **Re-checked 27 Dec 2026.** Some details below are older; where they differ, the comparison page is right.
+> Kilo now has an opt-in, per-project memory, separate from the deprecated Memory Bank.
 
 Kilo Code is an open source, end-to-end AI coding agent, launched in March 2025 as a fork of Roo Code (itself a fork of Cline); since April 2026 its VS Code extension and CLI are rebuilt on an OpenCode-based core. It works across VS Code, JetBrains, a standalone CLI, a cloud agent, and mobile apps, and routes to 500+ models across 60+ providers through its own model gateway. By mid-2026 it reported 1.5M+ users, 3M+ "Kilo Coders," 40T+ tokens processed, and an $8M seed round.
 

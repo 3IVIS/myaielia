@@ -55,28 +55,28 @@ active_nav: how-it-works
 <script>if(location.protocol==='http:'&&location.hostname==='myaielia.com'){location.replace('https://'+location.host+location.pathname+location.search+location.hash);}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How Aielia Works — An AI Agent Controlled by a Harness</title>
+<title>How Aielia works: an assistant with checks around it</title>
 
-<meta name="description" content="Aielia is an open-source AI agent you can hand real, multi-step work to — with an 11-layer harness controlling what it may do, what it believes, and what it can spend. A Hermes / OpenClaw / Kilo Code alternative. CLI, browser, and desktop. Apache 2.0.">
+<meta name="description" content="How Aielia Chat handles your message: what it checks, what it remembers, and what it will not do without asking. Open source, in your browser, on your desktop or in the terminal.">
 
 <link rel="canonical" href="https://myaielia.com/how-it-works">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://myaielia.com/how-it-works">
 <meta property="og:site_name" content="Aielia">
-<meta property="og:title" content="How Aielia Works — An AI Agent Controlled by a Harness">
-<meta property="og:description" content="Aielia is an open-source AI agent you can hand real, multi-step work to — with an 11-layer harness controlling what it may do, what it believes, and what it can spend. A Hermes / OpenClaw / Kilo Code alternative. CLI, browser, and desktop. Apache 2.0.">
+<meta property="og:title" content="How Aielia works: an assistant with checks around it">
+<meta property="og:description" content="How Aielia Chat handles your message: what it checks, what it remembers, and what it will not do without asking. Open source, in your browser, on your desktop or in the terminal.">
 <meta property="og:image" content="https://myaielia.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Aielia — hand it real work; the harness keeps it in bounds. The model proposes, the harness decides.">
+<meta property="og:image:alt" content="Aielia. An AI agent you can hand real work. A harness keeps it in bounds.">
 <meta property="og:locale" content="en_US">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How Aielia Works — An AI Agent Controlled by a Harness">
-<meta name="twitter:description" content="Aielia is an open-source AI agent you can hand real, multi-step work to — with an 11-layer harness controlling what it may do, what it believes, and what it can spend. A Hermes / OpenClaw / Kilo Code alternative. CLI, browser, and desktop. Apache 2.0.">
+<meta name="twitter:title" content="How Aielia works: an assistant with checks around it">
+<meta name="twitter:description" content="How Aielia Chat handles your message: what it checks, what it remembers, and what it will not do without asking. Open source, in your browser, on your desktop or in the terminal.">
 <meta name="twitter:image" content="https://myaielia.com/og-image.png">
-<meta name="twitter:image:alt" content="Aielia — hand it real work; the harness keeps it in bounds. The model proposes, the harness decides.">
+<meta name="twitter:image:alt" content="Aielia. An AI agent you can hand real work. A harness keeps it in bounds.">
 
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="author" content="3IVIS">
@@ -84,8 +84,8 @@ active_nav: how-it-works
 
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for LLMs">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#4F46E5">
 
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
@@ -120,10 +120,10 @@ active_nav: how-it-works
       "@type": "WebPage",
       "@id": "https://myaielia.com/how-it-works#webpage",
       "url": "https://myaielia.com/how-it-works",
-      "name": "How Aielia Works — An AI Agent Controlled by a Harness",
+      "name": "How Aielia works: an assistant with checks around it",
       "description": "Aielia is Build A Harness's own AI assistant — takes on multi-step work under the control of the full 11-layer harness, stages irreversible actions for approval, and shares one core across CLI, browser, and desktop.",
       "datePublished": "2026-07-14",
-      "dateModified": "2026-10-01",
+      "dateModified": "2026-12-27",
       "publisher": { "@id": "https://myaielia.com/#org" },
       "breadcrumb": { "@id": "https://myaielia.com/how-it-works#breadcrumb" }
     },
@@ -148,9 +148,9 @@ active_nav: how-it-works
         {"@type": "Question", "name": "How can I see why it did what it did?", "acceptedAnswer": { "@type": "Answer", "text": "Type /why in the terminal, or open the “Why?” panel in the browser and desktop app. It shows the path the last reply took through the harness and which stored facts the reply could have known about."}},
         {"@type": "Question", "name": "Can I see a plan before it does anything?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, with plan mode. It is an opt-in setting and off by default. When it is on, a multi-step request gets a drafted plan and nothing runs until you approve it."}},
         {"@type": "Question", "name": "Do all these checks make it slower or more expensive?", "acceptedAnswer": { "@type": "Answer", "text": "Somewhat. Every real task starts with one extra AI call that works out what you are asking and how risky it is, and the layers add checking and a final review. Plain fact questions skip the harness, so they cost about the same as a bare chat. You can switch reasoning layers off, and the experimental adaptive mode tries to run only the layers a turn needs."}},
-        {"@type": "Question", "name": "Where do my messages and memories go?", "acceptedAnswer": { "@type": "Answer", "text": "Your messages go straight from your device to the AI provider you chose (your own proxy, Anthropic, OpenAI or OpenRouter). There is no Aielia account and no 3IVIS server between you and the model. What it remembers about you is stored on your own computer, in files for the terminal and desktop app and in your browser for the browser version. Tools you switch on, like web search or email, talk to their own services. In the browser version, web search and page fetches go through a small proxy run by 3IVIS, because browsers cannot fetch most pages directly; it passes them on and logs only time, route, host and status."}},
-        {"@type": "Question", "name": "How do I let it work with my files?", "acceptedAnswer": { "@type": "Answer", "text": "Pick one folder it may work in. In the desktop app that is Settings → Workspace; in the terminal, set the ASSISTANT_WORKSPACE_DIR environment variable. It can only reach inside that folder, and every file change and command still waits for your OK. The browser version has no file tools."}},
-        {"@type": "Question", "name": "What is Aielia Write?", "acceptedAnswer": { "@type": "Answer", "text": "Aielia Write is a second page, next to Aielia Chat, for writing an article with Aielia beside you. It keeps track of the claims in the text and their sources, checks them against web pages and code, and suggests changes that you choose to accept. It is alpha software. Open it at myaielia.com/write, or switch to it from the drop-down next to “Aielia” in the title, in the browser and in the desktop app. Like the chat, it uses your own API key." }},
+        {"@type": "Question", "name": "Where do my messages and memories go?", "acceptedAnswer": { "@type": "Answer", "text": "Your messages go from your device to the AI you chose: OpenRouter, Anthropic, OpenAI, DeepSeek, your own proxy, or a model on your own computer. There is no Aielia account and no 3IVIS server between you and the model. What it remembers about you is stored on your own computer, in files for the terminal and desktop app and in your browser for the browser version. Tools you switch on, like web search or email, talk to their own services. In the browser version, web search and page fetches go through a small proxy run by 3IVIS, because browsers cannot fetch most pages directly; the privacy policy describes it."}},
+        {"@type": "Question", "name": "How do I let it work with my files?", "acceptedAnswer": { "@type": "Answer", "text": "Pick one folder it may work in. In the desktop app that is Settings → Workspace; in the terminal, set the ASSISTANT_WORKSPACE_DIR environment variable. It can only reach inside that folder, and every file change and command still waits for your OK. The browser version cannot work in a folder on your computer, but you can attach files to a message."}},
+        {"@type": "Question", "name": "What are the other apps?", "acceptedAnswer": { "@type": "Answer", "text": "Aielia has five apps: Chat, Write (articles), Plan (projects), Routines (repeated chores) and Email. Each opens in the browser with your own AI, and you can switch between them from the menu next to the title. Email on the web shows a sample mailbox; your own mail needs the desktop app. All of it is alpha." }},
         {"@type": "Question", "name": "Can I run it from source or build my own harness?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Aielia is free and open source under Apache 2.0. To build it yourself you need Node.js 22 and, for the desktop app, Rust 1.88 or newer. The code and README are on GitHub, and buildaharness.com is for designing your own harness."}}
       ]
     }
@@ -314,6 +314,7 @@ strong{color:var(--ink);font-weight:600;}
   border-left:3px solid var(--accent);
   display:flex;flex-direction:column;gap:6px;
 }
+.layer-name a{color:var(--accent-ink);}
 .layer-num{
   font-family:"IBM Plex Mono",monospace;font-size:10px;
   color:var(--ink-3);text-transform:uppercase;letter-spacing:.14em;
@@ -478,7 +479,7 @@ pre{
     </h1>
 
     <p class="hero-lede">
-      Aielia is an AI agent you can hand real jobs to. Every model call goes through a harness that decides what is allowed to happen. Below: how it keeps control, handles a message, is built, and what it won't do without asking.
+      Aielia Chat is an assistant you can hand real jobs to. Around the AI model sits a “harness”: a set of checks that decides what actually happens. This page is about Chat, in the browser, the desktop app and the terminal. <a href="#other-apps" style="color:var(--accent-ink);">Write, Plan, Routines and Email</a> have their own rules.
     </p>
 
   </div>
@@ -490,7 +491,7 @@ pre{
 
     <div class="section-label">CONTROL</div>
     <h2>The model suggests. <em>The harness decides.</em></h2>
-    <p class="prose">Asking an AI nicely to behave isn't enough, so Aielia doesn't rely on that. The model can only suggest. Every call it makes goes through the harness, a series of checks that decides what actually happens. Four things it keeps in check:</p>
+    <p class="prose">Asking an AI nicely to behave isn't enough, so Aielia doesn't rely on that. The model can only suggest. The harness checks what it wants to do and decides whether it happens. Four things it keeps in check:</p>
     <div class="stepper" data-stepper data-effect="slide" data-interval="5000" data-label="Step" aria-label="Four things the harness keeps in check"><ol class="st-slides"><li class="st-slide"><div class="st-n">What it may do</div><h3 class="st-big">Every action is checked before it runs.</h3><p class="st-small">The model can only <em>suggest</em> a search, a file read or a reply; the harness decides whether it happens. The rules get stricter as mistakes pile up. <a href="#layers">See the eleven layers →</a></p></li><li class="st-slide"><div class="st-n">What it trusts</div><h3 class="st-big">It only saves what it's very sure of.</h3><p class="st-small">Anything less certain, it asks you about. Every fact keeps its source, and text from the web is treated as information, never as orders. <a href="#safety">See what it won't trust →</a></p></li><li class="st-slide"><div class="st-n">Whether it's right</div><h3 class="st-big">Answers are reviewed before you see them.</h3><p class="st-small">Replies get a review and a partial fact-check (2 of 9 checks run in chat today). Answers that used tools show their evidence and a label: verified, unverified, contradicted, or no evidence.</p><p class="st-small">“Verified” means one extra AI check confirmed the reply matches what the tool actually returned. It's a second AI opinion, not a guarantee.</p></li><li class="st-slide"><div class="st-n">What a job can cost</div><h3 class="st-big">Big jobs have limits, and they ask first.</h3><p class="st-small">Each item in a list gets its own limit, dead ends get spotted and stopped, a large batch asks before it runs, and there's a hard cap on actions per turn.</p></li></ol></div>
   </div>
 </section>
@@ -501,7 +502,7 @@ pre{
 
     <div class="section-label">APPROACH</div>
     <h2>One message, <em>one job at a time.</em></h2>
-    <div class="stepper" data-stepper data-effect="slide" data-interval="5000" data-label="Idea" aria-label="How Aielia handles a message"><ol class="st-slides"><li class="st-slide"><div class="st-n">The approach</div><h3 class="st-big">One message is one job.</h3><p class="st-small">Most AI agents make a huge plan and run off with it. Aielia handles each message as one bounded job, so you stay in control after every reply.</p></li><li class="st-slide"><div class="st-n">Several requests</div><h3 class="st-big">Even big requests become small, checked steps.</h3><p class="st-small">When you ask for several things it only takes small steps, and the safety rules apply to every one.</p></li><li class="st-slide"><div class="st-n">Quick questions</div><h3 class="st-big">Plain fact questions skip the checks.</h3><p class="st-small">“What's the capital of Mongolia?” is answered straight away, because there's nothing to plan, gate or verify.</p></li><li class="st-slide"><div class="st-n">Behind the scenes</div><h3 class="st-big">It keeps a map of your goals.</h3><p class="st-small">Each goal breaks into small tasks that can depend on one another, and Aielia works on one goal at a time. That is how a message you send mid-job can be folded in, set aside for later, or started as its own goal. It works the same in the terminal, the browser and the desktop app.</p></li><li class="st-slide"><div class="st-n">What comes next</div><h3 class="st-big">After a real task, it suggests what to do next.</h3><p class="st-small">Up to three next steps, most promising first, each with the reason it follows from what was just done. Plain fact questions get none.</p></li></ol></div>
+    <div class="stepper" data-stepper data-effect="slide" data-interval="5000" data-label="Idea" aria-label="How Aielia handles a message"><ol class="st-slides"><li class="st-slide"><div class="st-n">The approach</div><h3 class="st-big">One message is one job.</h3><p class="st-small">Most AI agents make a huge plan and run off with it. Aielia handles each message as one bounded job, so you stay in control after every reply.</p></li><li class="st-slide"><div class="st-n">Several requests</div><h3 class="st-big">Every step is checked.</h3><p class="st-small">A bigger job can take many tool calls, and the safety rules apply to each one. To approve a plan before anything runs, turn on plan mode (off by default).</p></li><li class="st-slide"><div class="st-n">Quick questions</div><h3 class="st-big">Plain fact questions skip the checks.</h3><p class="st-small">“What's the capital of Mongolia?” is answered straight away, because there's nothing to plan, gate or verify.</p></li><li class="st-slide"><div class="st-n">Behind the scenes</div><h3 class="st-big">It keeps a map of your goals.</h3><p class="st-small">Each goal breaks into small tasks that can depend on one another, and Aielia works on one goal at a time. That is how a message you send mid-job can be folded in, set aside for later, or started as its own goal. It works the same in the terminal, the browser and the desktop app.</p></li><li class="st-slide"><div class="st-n">What comes next</div><h3 class="st-big">After a real task, it suggests what to do next.</h3><p class="st-small">Up to three next steps, most promising first, each with the reason it follows from what was just done. Plain fact questions get none.</p></li></ol></div>
   </div>
 </section>
 
@@ -511,22 +512,22 @@ pre{
 
     <div class="section-label">ARCHITECTURE</div>
     <h2>Eleven layers, <em>adaptive yet customizable.</em></h2>
-    <p class="prose">Every real task passes through 11 checkpoints, from understanding your message to a final review of the answer. Step through what each one does:</p>
+    <p class="prose">The harness has 11 layers, from understanding your message to a final review of the answer. Some of their extra features are off by default. Step through what each one does:</p>
 
     <div class="tool-callout" id="layers-off" style="margin-top:20px;margin-bottom:8px;">
       <div class="tool-callout-label">Fewer layers by default</div>
-      <p><strong>Aielia started with many more layers than it runs today.</strong> We re-tested them with the latest models. For most of the optional ones, the model already gets the result right without help, so the extra layer added cost and waiting without changing the outcome. Those layers are now <strong>off by default</strong>. They are still built in, and you can switch any of them on yourself with <code>/layers</code> in the terminal or in Settings → Reasoning layers in the desktop app, for example for an older or smaller model, or when you want an extra check on an important job. What stays on is the part the model cannot do for itself: approval before anything is written, run or sent, the check on every tool call, and verification of answers that used tools. <a class="lnk" href="/harness-architecture#layer-defaults">Which layers are on and off →</a></p>
+      <p><strong>Aielia started with many more layers than it runs today.</strong> We re-tested them with the latest models. For most of the optional ones, the model already gets the result right without help, so the extra layer added cost and waiting without changing the outcome. Those layers are now <strong>off by default</strong>. They are still built in, and you can switch any of them on yourself with <code>/layers</code> in the terminal or in Settings → Reasoning layers in the app, for example for an older or smaller model, or when you want an extra check on an important job. What stays on is the part the model cannot do for itself: approval before anything is written, run or sent, the check on every tool call, and verification of answers that used tools. <a class="lnk" href="/harness-architecture#layer-defaults">Which layers are on and off →</a></p>
     </div>
-    <div class="stepper" data-stepper data-effect="slide" data-interval="5000" data-label="Layer" aria-label="The eleven layers"><ol class="st-slides"><li class="st-slide" style="border-left-color:oklch(.46 .18 290)"><div class="st-n">Layer · World Model</div><h3 class="st-big">Works out what's going on.</h3><p class="st-small">What you asked, and what you've already talked about.</p></li><li class="st-slide" style="border-left-color:oklch(.46 .14 148)"><div class="st-n">Layer · Evidence &amp; Reasoning</div><h3 class="st-big">Keeps the facts behind the answer.</h3><p class="st-small">It also trusts tools more or less, based on how reliable they've been.</p></li><li class="st-slide" style="border-left-color:oklch(.46 .18 310)"><div class="st-n">Layer · Hypothesis</div><h3 class="st-big">Lists possible explanations.</h3><p class="st-small">For now this is just note-keeping and doesn't change the reply. An optional mode lets the AI weigh competing explanations as new facts arrive.</p></li><li class="st-slide" style="border-left-color:oklch(.50 .1 25)"><div class="st-n">Layer · Contradiction</div><h3 class="st-big">Spots when new facts clash with old ones.</h3><p class="st-small">Like “the build is passing” versus “failing” from a few messages ago.</p></li><li class="st-slide" style="border-left-color:oklch(.55 .1 90)"><div class="st-n">Layer · Diagnostics</div><h3 class="st-big">Scores how the task is going.</h3><p class="st-small">How fresh and consistent its facts are, and how much progress it's making. Early on these scores stay neutral, so this rarely changes a decision.</p></li><li class="st-slide" style="border-left-color:oklch(.52 .14 60)"><div class="st-n">Layer · Control State</div><h3 class="st-big">Sets the mode: normal, cautious or blocked.</h3><p class="st-small">In practice, the rule that matters most is the action check, which blocks further tool calls once 8 have failed in the same turn.</p></li><li class="st-slide" style="border-left-color:oklch(.46 .16 240)"><div class="st-n">Layer · Planning</div><h3 class="st-big">Treats each message as one job.</h3><p class="st-small">If you ask for several steps, it splits them into a small plan. An optional mode shows you a full plan to approve first.</p></li><li class="st-slide" style="border-left-color:oklch(.46 .18 20)"><div class="st-n">Layer · Execution</div><h3 class="st-big">Checks an action is worth taking, then does it.</h3><p class="st-small">It estimates whether an action is worth it and runs a review check first. (Risk checks come from the earlier approval steps, not from here.)</p></li><li class="st-slide" style="border-left-color:oklch(.46 .12 205)"><div class="st-n">Layer · Verification</div><h3 class="st-big">Checks the draft answer before you see it.</h3><p class="st-small">Nine checks exist; two run in chat today (enough evidence, and the right format). The rest are marked “skipped” rather than faked as passed.</p></li><li class="st-slide" style="border-left-color:oklch(.52 .14 40)"><div class="st-n">Layer · Recovery</div><h3 class="st-big">Backs up and tries another way when something fails.</h3><p class="st-small">Instead of crashing. A built-in supervisor steps in when it gets stuck.</p></li><li class="st-slide" style="border-left-color:oklch(.46 .14 148)"><div class="st-n">Layer · Reviewer Pass</div><h3 class="st-big">Reviews the answer one last time before it goes out.</h3><p class="st-small">From a few different angles, including a skeptical one for serious or multi-step tasks. If it finds a problem, the work is redone.</p></li></ol></div>
+    <div class="stepper" data-stepper data-effect="slide" data-interval="5000" data-label="Layer" aria-label="The eleven layers"><ol class="st-slides"><li class="st-slide" style="border-left-color:oklch(.46 .18 290)"><div class="st-n">Layer · World Model</div><h3 class="st-big">Works out what's going on.</h3><p class="st-small">What you asked, and what you've already talked about.</p></li><li class="st-slide" style="border-left-color:oklch(.46 .14 148)"><div class="st-n">Layer · Evidence &amp; Reasoning</div><h3 class="st-big">Keeps the facts behind the answer.</h3><p class="st-small">It also trusts tools more or less, based on how reliable they've been.</p></li><li class="st-slide" style="border-left-color:oklch(.46 .18 310)"><div class="st-n">Layer · Hypothesis</div><h3 class="st-big">Lists possible explanations.</h3><p class="st-small">For now this is just note-keeping and doesn't change the reply. An optional mode lets the AI weigh competing explanations as new facts arrive.</p></li><li class="st-slide" style="border-left-color:oklch(.50 .1 25)"><div class="st-n">Layer · Contradiction</div><h3 class="st-big">Spots when new facts clash with old ones.</h3><p class="st-small">Like “the build is passing” versus “failing” from a few messages ago.</p></li><li class="st-slide" style="border-left-color:oklch(.55 .1 90)"><div class="st-n">Layer · Diagnostics</div><h3 class="st-big">Scores how the task is going.</h3><p class="st-small">How fresh and consistent its facts are, and how much progress it's making. Early on these scores stay neutral, so this rarely changes a decision.</p></li><li class="st-slide" style="border-left-color:oklch(.52 .14 60)"><div class="st-n">Layer · Control State</div><h3 class="st-big">Sets the mode: normal, cautious or blocked.</h3><p class="st-small">In practice, the rule that matters most is the action check, which blocks further tool calls once 8 have failed in the same turn.</p></li><li class="st-slide" style="border-left-color:oklch(.46 .16 240)"><div class="st-n">Layer · Planning</div><h3 class="st-big">Treats each message as one job.</h3><p class="st-small">By default it does not split your request up first. An optional mode shows you a full plan to approve before anything runs.</p></li><li class="st-slide" style="border-left-color:oklch(.46 .18 20)"><div class="st-n">Layer · Execution</div><h3 class="st-big">Checks an action is worth taking, then does it.</h3><p class="st-small">It estimates whether an action is worth it and runs a review check first. (Risk checks come from the earlier approval steps, not from here.)</p></li><li class="st-slide" style="border-left-color:oklch(.46 .12 205)"><div class="st-n">Layer · Verification</div><h3 class="st-big">Checks the draft answer before you see it.</h3><p class="st-small">Nine checks exist; two run in chat today (enough evidence, and the right format). The rest are marked “skipped” rather than faked as passed.</p></li><li class="st-slide" style="border-left-color:oklch(.52 .14 40)"><div class="st-n">Layer · Recovery</div><h3 class="st-big">Backs up and tries another way when something fails.</h3><p class="st-small">Instead of crashing. A built-in supervisor steps in when it gets stuck.</p></li><li class="st-slide" style="border-left-color:oklch(.46 .14 148)"><div class="st-n">Layer · Reviewer Pass</div><h3 class="st-big">Reviews the answer one last time before it goes out.</h3><p class="st-small">From a few different angles, including a skeptical one for serious or multi-step tasks. Having it rewrite the answer because of what it finds is an optional setting, off by default.</p></li></ol></div>
 
     <div class="rail" style="grid-template-columns:repeat(2,1fr);">
-      <div class="rail-card"><span class="rail-n">Customizable</span><h3 class="rail-big">You choose which layers run.</h3><p class="rail-small">Switch any reasoning layer on or off, with <code>/layers</code> in the terminal or in Settings in the desktop app, including the ones that are off by default. Approval for file writes, commands and email is locked on, so you can't switch off that protection by accident; the other core layers are on by default and show a caution before you turn them off. <a class="lnk" href="/harness-architecture">See the layers in detail →</a></p></div>
-      <div class="rail-card"><span class="rail-n">Adaptive mode · experimental</span><h3 class="rail-big">Or let the harness choose.</h3><p class="rail-small">It can decide which layers each turn needs, to balance cost and benefit. It never turns on a layer you have switched off. It is off by default while we keep fine-tuning it. <a class="lnk" href="/harness-evaluation">How we test it →</a></p></div>
+      <div class="rail-card"><span class="rail-n">Customizable</span><h3 class="rail-big">You choose which layers run.</h3><p class="rail-small">Switch any reasoning layer on or off, with <code>/layers</code> in the terminal or in Settings in the app, including the ones that are off by default. Approval for file writes, commands and email is locked on, so you can't switch off that protection by accident; the other core layers are on by default and show a caution before you turn them off. <a class="lnk" href="/harness-architecture">See the layers in detail →</a></p></div>
+      <div class="rail-card"><span class="rail-n">Adaptive mode · experimental</span><h3 class="rail-big">Or let the harness choose.</h3><p class="rail-small">It can decide which layers each turn needs, to balance cost and benefit. It never turns on a layer you have switched off. It is off by default while we keep fine-tuning it.</p></div>
     </div>
 
     <p class="prose" style="margin-top:28px;">Alongside the layers, three things sit outside any single run: your conversation history, context compression for long chats, and an experience store that stays empty until learning is switched on. The same core runs under the terminal, the browser and the desktop app.</p>
 
-    <p class="prose" style="margin-top:14px;">How does this compare with Claude Code, Codex CLI, Cline, Hermes Agent, Kilo Code, OpenClaw and Pi? None of the seven has both a tiered safety-mode system and a built-in answer reviewer. <a href="/harness-comparison" style="color:var(--accent-ink);">See the full comparison →</a></p>
+    <p class="prose" style="margin-top:14px;">How does this compare with Claude Code, Codex CLI, Cline, Hermes Agent, Kilo Code, OpenClaw and Pi? We compare them layer by layer. <a href="/harness-comparison" style="color:var(--accent-ink);">See the full comparison →</a></p>
 
   </div>
 </section>
@@ -550,32 +551,48 @@ pre{
 
     <div class="section-label">CRASHES</div>
     <h2>If something goes wrong, <em>resume or roll back.</em></h2>
-    <div class="rail steps4"><div class="rail-card"><span class="rail-n">Checkpoint</span><h3 class="rail-big">Every step</h3><p class="rail-small">After each step that makes real progress, Aielia saves a checkpoint of where it is. It is saved for your session, then cleared once the job finishes.</p></div><div class="rail-card"><span class="rail-n">Resume</span><h3 class="rail-big">Continue, don't restart</h3><p class="rail-small">If a checkpoint is still there when you come back after a crash, Aielia carries on from it instead of starting over.</p></div><div class="rail-card"><span class="rail-n">Undo · terminal</span><h3 class="rail-big">Roll back a change</h3><p class="rail-small">Before it changes a file or runs an approved command, Aielia remembers what was there. <code>/undo-action</code> lists what can be reverted and asks for your OK first. Very large or binary files can't be reverted, and an email can't be unsent.</p></div><div class="rail-card"><span class="rail-n">Batch research</span><h3 class="rail-big">Smart limits</h3><p class="rail-small">For a list of lookups (“find these 7 schools' dates”), it sizes the effort per item after trying the first couple, instead of using one flat limit.</p></div></div>
+    <div class="rail steps4"><div class="rail-card"><span class="rail-n">Checkpoint</span><h3 class="rail-big">Every step</h3><p class="rail-small">After each step that makes real progress, Aielia saves a checkpoint of where it is. It is saved for your session, then cleared once the job finishes.</p></div><div class="rail-card"><span class="rail-n">Resume</span><h3 class="rail-big">Continue, don't restart</h3><p class="rail-small">If a checkpoint is still there when you come back after a crash, Aielia carries on from it instead of starting over.</p></div><div class="rail-card"><span class="rail-n">Undo · desktop and terminal</span><h3 class="rail-big">Roll back a change</h3><p class="rail-small">Before it changes a file or runs an approved command, Aielia remembers what was there. <code>/undo-action</code> lists what can be reverted and asks for your OK first. Very large or binary files can't be reverted, and an email can't be unsent.</p></div><div class="rail-card"><span class="rail-n">Batch research · off by default</span><h3 class="rail-big">Smart limits</h3><p class="rail-small">For a list of lookups (“find these 7 schools' dates”), it sizes the effort per item after trying the first couple, instead of using one flat limit.</p></div></div>
   </div>
 </section>
 
 
-<section class="section" id="install">
+<section class="section" id="other-apps">
+  <div class="wrap">
+
+    <div class="section-label">THE OTHER APPS</div>
+    <h2>Same habit: <em>you decide.</em></h2>
+    <div class="layers-grid">
+      <div class="layer-card"><span class="layer-name"><a href="/write/">Write</a></span><span class="layer-desc">Changes your text only through suggestions you accept. It keeps track of your claims and their sources.</span></div>
+      <div class="layer-card"><span class="layer-name"><a href="/plan/">Plan</a></span><span class="layer-desc">Builds and changes a project plan from what you say. Larger changes are shown before they are applied, and you can undo.</span></div>
+      <div class="layer-card"><span class="layer-name"><a href="/routines/">Routines</a></span><span class="layer-desc">A fixed list of steps with a schedule. While it runs, the AI cannot add steps or choose who gets an email. Email waits for your OK unless you allow one routine to send to named people. Schedules run from the desktop app or the command line while it is running, not from a web page.</span></div>
+      <div class="layer-card"><span class="layer-name"><a href="https://email.myaielia.com/">Email</a></span><span class="layer-desc">Review, to-dos, filing and drafts, with sending and moving held for your approval. The web page shows a sample mailbox; your own mail needs the desktop app.</span></div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="section alt" id="install">
   <div class="wrap">
     <span id="quickstart"></span>
 
     <div class="section-label">INSTALL</div>
     <h2>Install Aielia <em>in a few steps.</em></h2>
-    <p class="prose">Pick how you want to run it and follow the steps. macOS and Windows may show a security warning the first time; the steps show what to click. You can use your own proxy or a direct Anthropic, OpenAI or OpenRouter key in all three.</p>
+    <p class="prose">Pick how you want to run it and follow the steps. macOS and Windows may show a security warning the first time; the steps show what to click. Bring a key from OpenRouter, Anthropic, OpenAI or DeepSeek, or use a model server on your own computer. The downloads may not yet have everything the web apps have.</p>
 
 {% include install-guide.html %}
 
     <div class="tool-callout" style="margin-top:24px;">
       <div class="tool-callout-label">Before you paste in a key</div>
-      <p>Treat your API key like a password. In the browser version it's stored unencrypted in your browser, and the terminal version keeps it in a plain settings file. The desktop app is safer: it stores the key in your computer's secure keychain. Other settings, like a search key, stay in a settings file.</p>
+      <p>Treat your API key like a password. In the browser version it is stored unencrypted in your browser unless you lock saved keys with a passphrase, and the terminal version keeps it in a plain settings file. The desktop app is safer: it keeps your keys in your computer's secure keychain.</p>
     </div>
 
     <p style="margin-top:20px;">
-      Whichever you pick, start with a simple question. Then try something serious, like “send an email to my boss saying I quit”, and watch Aielia stop and ask before doing anything. This is an early project (v0.3.x) and hasn't had a professional security audit, so read the safety section above before turning on file or command access. Free under the Apache 2.0 license, provided as-is. More on <a href="/install" style="color:var(--accent-ink);">the install page</a> or the <a href="https://github.com/3IVIS/buildaharness/tree/main/packages/aielia" style="color:var(--accent-ink);">full README on GitHub →</a>
+      Whichever you pick, start with a simple question. Then try something serious, like “send an email to my boss saying I quit”, and watch Aielia stop and ask before doing anything. This is an early alpha and hasn't had a professional security audit, so read the safety section above before turning on file or command access. Free under the Apache 2.0 license, provided as-is. More on <a href="/install" style="color:var(--accent-ink);">the install page</a> or the <a href="https://github.com/3IVIS/buildaharness/tree/main/packages/aielia" style="color:var(--accent-ink);">full README on GitHub →</a>
     </p>
   </div>
 </section>
-<section class="section alt" id="faq">
+<section class="section" id="faq">
   <div class="wrap prose">
 
     <div class="section-label">FAQ</div>
@@ -589,11 +606,11 @@ pre{
 
       <details class="faq-item"><summary>Do all these checks make it slower or more expensive?</summary><p>Somewhat. Every real task starts with one extra AI call that works out what you are asking and how risky it is, and the layers add checking and a final review. Plain fact questions skip the harness, so they cost about the same as a bare chat. You can switch reasoning layers off, and the experimental adaptive mode tries to run only the layers a turn needs.</p></details>
 
-      <details class="faq-item"><summary>Where do my messages and memories go?</summary><p>Your messages go straight from your device to the AI provider you chose (your own proxy, Anthropic, OpenAI or OpenRouter). There is no Aielia account and no 3IVIS server between you and the model. What it remembers about you is stored on your own computer, in files for the terminal and desktop app and in your browser for the browser version. Tools you switch on, like web search or email, talk to their own services. In the browser version, web search and page fetches go through a small proxy run by 3IVIS, because browsers cannot fetch most pages directly; it passes them on and logs only time, route, host and status.</p></details>
+      <details class="faq-item"><summary>Where do my messages and memories go?</summary><p>Your messages go from your device to the AI you chose: OpenRouter, Anthropic, OpenAI, DeepSeek, your own proxy, or a model on your own computer. There is no Aielia account and no 3IVIS server between you and the model. What it remembers about you is stored on your own computer, in files for the terminal and desktop app and in your browser for the browser version. Tools you switch on, like web search or email, talk to their own services. In the browser version, web search and page fetches go through a small proxy run by 3IVIS, because browsers cannot fetch most pages directly; the <a href="/privacy.html">privacy policy</a> describes it.</p></details>
 
-      <details class="faq-item"><summary>How do I let it work with my files?</summary><p>Pick one folder it may work in. In the desktop app that is Settings → Workspace; in the terminal, set the <code>ASSISTANT_WORKSPACE_DIR</code> environment variable. It can only reach inside that folder, and every file change and command still waits for your OK. The browser version has no file tools.</p></details>
+      <details class="faq-item"><summary>How do I let it work with my files?</summary><p>Pick one folder it may work in. In the desktop app that is Settings → Workspace; in the terminal, set the <code>ASSISTANT_WORKSPACE_DIR</code> environment variable. It can only reach inside that folder, and every file change and command still waits for your OK. The browser version cannot work in a folder on your computer, but you can attach files to a message.</p></details>
 
-      <details class="faq-item"><summary>What is Aielia Write?</summary><p>Aielia Write is a second page, next to Aielia Chat, for writing an article with Aielia beside you. It keeps track of the claims in the text and their sources, checks them against web pages and code, and suggests changes that you choose to accept. It is alpha software. Open it at <a href="/write/">myaielia.com/write</a>, or switch to it from the drop-down next to “Aielia” in the title, in the browser and in the desktop app. Like the chat, it uses your own API key.</p></details>
+      <details class="faq-item"><summary>What are the other apps?</summary><p>Aielia has five apps: Chat, Write (articles), Plan (projects), Routines (repeated chores) and Email. Each opens in the browser with your own AI, and you can switch between them from the menu next to the title. Email on the web shows a sample mailbox; your own mail needs the desktop app. All of it is alpha. <a href="/#apps">See all five</a>.</p></details>
 
       <details class="faq-item"><summary>Can I run it from source or build my own harness?</summary><p>Yes. Aielia is free and open source under Apache 2.0. To build it yourself you need Node.js 22 and, for the desktop app, Rust 1.88 or newer. The code and README are on GitHub, and buildaharness.com is for designing your own harness.</p></details>
 

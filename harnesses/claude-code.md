@@ -4,6 +4,9 @@
 > [myaielia.com/harness-comparison](https://myaielia.com/harness-comparison),
 > which is the canonical, maintained version — star, release and token-volume figures there
 > take precedence over this file. Figures below were read on 2026-10-06.
+>
+> **Re-checked 27 Dec 2026.** Some details below are older; where they differ, the comparison page is right.
+> Latest release on that date: v2.1.358.
 
 Claude Code is Anthropic's agentic coding tool. It is **proprietary**: the `anthropics/claude-code` repository (created 2025-02-22, ~149,600 stars, latest release v2.1.291 on 2026-10-06) holds the issue tracker, plugins, examples and changelog, and its `LICENSE.md` reads "© Anthropic PBC. All rights reserved. Use is subject to Anthropic's Commercial Terms of Service." On OpenRouter's daily view it was #2 at ~1.06T tokens (OpenRouter likely undercounts tools usually run against their vendor's own API — see the caveat on the comparison page).
 

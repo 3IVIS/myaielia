@@ -150,3 +150,7 @@ footer{
   .hdr-actions .btn.btn-install{transition:none;}
   .hdr-actions .btn.btn-install:hover{transform:none;}
 }
+
+/* the long menu scrolls on short screens */
+.full-nav-menu{max-height:calc(100vh - 90px);overflow-y:auto;}
+.full-nav-menu a{flex-shrink:0;}
