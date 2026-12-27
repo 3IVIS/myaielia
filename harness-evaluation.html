@@ -44,7 +44,7 @@ active_nav: evaluation
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Does it work? Measured results for the Trajectory Supervisor | Aielia</title>
 
-<meta name="description" content="The Trajectory Supervisor measured on a purpose-built multi-turn corpus: 3 seeds, Claude Sonnet 5, LLM judge on. On injected stalls it recovered two tasks, at higher cost. Every run is published.">
+<meta name="description" content="The Trajectory Supervisor measured on a purpose-built multi-turn corpus: 8 tasks, each run 3 times, on Claude Sonnet 5. With a tool failure injected mid-task it recovered two tasks, at higher cost. Every run is published.">
 
 <link rel="canonical" href="https://myaielia.com/harness-evaluation">
 
@@ -52,7 +52,7 @@ active_nav: evaluation
 <meta property="og:url" content="https://myaielia.com/harness-evaluation">
 <meta property="og:site_name" content="Aielia">
 <meta property="og:title" content="Does it work? The Trajectory Supervisor, measured">
-<meta property="og:description" content="The Trajectory Supervisor measured on a purpose-built multi-turn corpus: 3 seeds, Claude Sonnet 5, LLM judge on. On injected stalls it recovered two tasks, at higher cost. Every run is published.">
+<meta property="og:description" content="The Trajectory Supervisor measured on a purpose-built multi-turn corpus: 8 tasks, each run 3 times, on Claude Sonnet 5. With a tool failure injected mid-task it recovered two tasks, at higher cost. Every run is published.">
 <meta property="og:image" content="https://myaielia.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -61,7 +61,7 @@ active_nav: evaluation
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Does it work? The Trajectory Supervisor, measured">
-<meta name="twitter:description" content="The Trajectory Supervisor measured on a purpose-built multi-turn corpus: 3 seeds, Claude Sonnet 5, LLM judge on. On injected stalls it recovered two tasks, at higher cost. Every run is published.">
+<meta name="twitter:description" content="The Trajectory Supervisor measured on a purpose-built multi-turn corpus: 8 tasks, each run 3 times, on Claude Sonnet 5. With a tool failure injected mid-task it recovered two tasks, at higher cost. Every run is published.">
 <meta name="twitter:image" content="https://myaielia.com/og-image.png">
 <meta name="twitter:image:alt" content="Aielia — measuring whether each harness feature earns its cost.">
 
@@ -85,9 +85,9 @@ active_nav: evaluation
       "@type": "Article",
       "@id": "https://myaielia.com/harness-evaluation#article",
       "headline": "Does it work? The Trajectory Supervisor, measured",
-      "description": "The Trajectory Supervisor measured on a purpose-built multi-turn corpus: 3 seeds, Claude Sonnet 5, LLM judge on. On injected stalls it recovered two tasks, at higher cost. Every run is published.",
+      "description": "The Trajectory Supervisor measured on a purpose-built multi-turn corpus: 8 tasks, each run 3 times, on Claude Sonnet 5. With a tool failure injected mid-task it recovered two tasks, at higher cost. Every run is published.",
       "datePublished": "2026-09-07",
-      "dateModified": "2026-10-01",
+      "dateModified": "2026-12-27",
       "author": { "@id": "https://myaielia.com/#org" },
       "publisher": { "@id": "https://myaielia.com/#org" },
       "mainEntityOfPage": "https://myaielia.com/harness-evaluation"
@@ -123,7 +123,7 @@ active_nav: evaluation
         {
           "@type": "Question",
           "name": "What model are these run on?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Claude Sonnet 5, with Claude Sonnet 5 as the LLM judge. Both ids are named on every transcript page." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Claude Sonnet 5. It is named on every transcript page." }
         },
         {
           "@type": "Question",
@@ -274,29 +274,29 @@ pre code{background:none;padding:0;color:inherit;}
       <a href="/">Aielia</a><span aria-hidden="true">/</span><span>Harness Evaluation</span>
     </nav>
 
-    <div class="eyebrow">EVALUATION · RULE 6 · EVERY RUN PUBLISHED</div>
+    <div class="eyebrow">EVALUATION · ONE FEATURE SO FAR · EVERY RUN PUBLISHED</div>
 
     <h1>We measure whether our own <em>features work.</em><br>Starting with the Trajectory Supervisor.</h1>
 
     <p class="hero-lede">
-      The Trajectory Supervisor is one of the newest parts of <a class="inline" href="/harness-architecture">the harness</a>,
-      and it cannot be judged on a one-shot question: it needs a stall with work already behind it. It was run on a
-      purpose-built multi-turn corpus, with the result decided by rules fixed in advance. On injected stalls it recovered
-      two tasks, at a real cost. Every run has its own page.
+      When Aielia gets stuck partway through a job, a part of <a class="inline" href="/harness-architecture">the harness</a>
+      called the Trajectory Supervisor picks a way out: look for more information, change approach or ask you. We tested
+      it on eight short conversations built to get stuck, with the rules for the verdict fixed in advance. It rescued two
+      of the six stuck ones, and it made those tests more expensive and slower. Every run has its own page.
     </p>
 
     <div class="stat-row" role="list">
       <div class="stat" role="listitem">
         <span class="stat-n">8 tasks</span>
-        <span class="stat-l">on a multi-turn corpus built for stalls, including two clean controls</span>
+        <span class="stat-l">of several messages each, built to get stuck, plus two that never do</span>
       </div>
       <div class="stat" role="listitem">
         <span class="stat-n" style="font-size:17px;">Effective, at more cost</span>
-        <span class="stat-l">by the evidence — details in the table below</span>
+        <span class="stat-l">details in the table below</span>
       </div>
       <div class="stat" role="listitem">
-        <span class="stat-n">3 seeds</span>
-        <span class="stat-l">24 runs per arm, Claude Sonnet 5, LLM judge on</span>
+        <span class="stat-n">3 runs</span>
+        <span class="stat-l">of each task, with and without the supervisor, on Claude Sonnet 5</span>
       </div>
     </div>
 
@@ -356,8 +356,8 @@ pre code{background:none;padding:0;color:inherit;}
       </div>
       <div class="method-card">
         <div class="mc-n">04 — MEASURE</div>
-        <h3>Three seeds, judge on</h3>
-        <p>Run the matrix at least three times. Report Δ task success, recovery, overconfident-wrong answers,
+        <h3>Three repeats</h3>
+        <p>Run every task at least three times. Report Δ task success, recovery, overconfident-wrong answers,
         cost, latency and tokens — each with a 95% confidence interval.</p>
       </div>
       <div class="method-card">
@@ -385,14 +385,15 @@ pre code{background:none;padding:0;color:inherit;}
   <div class="wrap">
     <div class="section-label">RESULTS</div>
     <h2>What the runs <em>showed.</em></h2>
-    <p class="prose">The Trajectory Supervisor, measured against the same assistant without it, three seeds, Claude Sonnet 5
-    as both the assistant and the judge. The verdict comes from fixed rules: a gain has to clear its confidence band to
-    count (here every seed agreed, so the band is zero-width), and a gain that costs more has to be big enough to justify it. The result page holds the case study, the
+    <p class="prose">The Trajectory Supervisor, measured against the same assistant without it, each task run three times on
+    Claude Sonnet 5. A run passes if the reply contains the right answer. A second, stronger AI judge later re-read all 48 runs and agreed with every pass and fail. The verdict comes from fixed rules: a gain has to clear its confidence band to
+    count (here all three runs agreed), and a gain that costs more has to be big enough to justify it. The result page holds the case study, the
     numbers and every run's transcript.</p>
 
-    <table class="cmp-table">
+    <div style="overflow-x:auto;">
+    <table class="cmp-table" style="min-width:560px;">
       <caption style="caption-side:bottom;text-align:left;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-3);letter-spacing:.04em;padding:12px 4px 0;">
-        LLM judge on, 3 seeds, 8 tasks. Model: Claude Sonnet 5 (assistant and judge), named on every transcript page.
+        8 tasks, 3 runs each, with and without the supervisor. Model: Claude Sonnet 5, named on every transcript page.
       </caption>
       <thead>
         <tr>
@@ -410,12 +411,13 @@ pre code{background:none;padding:0;color:inherit;}
           </td>
           <td>When a multi-turn task stalls after work is under way, a targeted directive (redirect, reframe, ask) recovers runs that would otherwise fail.</td>
           <td><span class="verdict keep">Better results, at higher cost</span></td>
-          <td>8 tasks, 3 seeds. Task success 37.5% &rarr; 62.5% (<span style="color:var(--green);font-weight:600;">+25 pts</span>). Two stalled tasks recovered only with it; three recovered by neither. Cost <strong style="color:var(--red);font-weight:600;">+43%</strong>, latency <strong style="color:var(--red);font-weight:600;">+33%</strong>. Never consulted on the two clean controls. Stalls are injected, not organic. Both gains are identical across all 3 seeds, so the interval is zero: two tasks, not a distribution.
+          <td>8 tasks, 3 runs each. Task success 37.5% &rarr; 62.5% (<span style="color:var(--green);font-weight:600;">+25 pts</span>). Two stalled tasks recovered only with it; three recovered by neither. Cost <strong style="color:var(--red);font-weight:600;">+43%</strong>, latency <strong style="color:var(--red);font-weight:600;">+33%</strong>. Never consulted on the two clean controls. Stalls are injected, not organic. All three runs agreed on every task, so this is a result about two tasks, not a general rate.
           <a href="/harness-evaluation/trajectory-supervisor-midtask/">Read the actual runs →</a></td>
         </tr>
       </tbody>
     </table>
-    <p class="prose" style="margin-top:20px;">The Trajectory Supervisor is the only feature measured at 3 seeds on a purpose-built corpus. Other layers have single-conversation, one-seed demonstrations, read turn by turn. Shown to change the outcome: semantic contradiction, model-inferred facts, semantic failure matching and its system-error retry, stuck-plan resume, the tool-policy gate (bounded work, not a better answer), mid-turn steering, next-step options, the structured ask-question mechanism and semantic compaction. Fires but shows no outcome difference, because the base model already does it: change review, source reliability, hypotheses, injection detection, verification, code plan templates and reviewer revision. Not demonstrable through the assistant: planning decomposition, diagnostics, and the harness-level control-state resolver. None of these has been run across 3 seeds.</p>
+    </div>
+    <p class="prose" style="margin-top:20px;">The Trajectory Supervisor is the only feature measured on its own purpose-built set of tasks. Other parts have been tried on a single conversation each, run once or a few times, and read turn by turn. Shown to change the outcome: semantic contradiction, model-inferred facts, semantic failure matching and its system-error retry, stuck-plan resume, the tool-policy gate (it stops a retry loop earlier; the answer is no better), mid-turn steering, next-step options and semantic compaction. The structured ask-question mechanism gave the same result with and without. Fires but shows no outcome difference, because the base model already does it: change review, source reliability, hypotheses, injection detection, verification, code plan templates and reviewer revision. Not demonstrable through the assistant: planning decomposition, diagnostics, and the harness-level control-state resolver. None of these has a published set of transcripts.</p>
   </div>
 </section>
 
@@ -424,8 +426,8 @@ pre code{background:none;padding:0;color:inherit;}
   <div class="wrap">
     <div class="section-label">THE CORPORA</div>
     <h2>Built for <em>the mechanism.</em></h2>
-    <p class="prose">Eight tasks, including controls where the feature should do nothing. The tasks are
-    small on purpose, so a grader can check them without a model's opinion. What makes them relevant is their shape.</p>
+    <p class="prose">Eight tasks, including two where the feature should do nothing. The tasks are
+    small on purpose, so a simple check can grade them. What makes them relevant is their shape.</p>
 
     <div class="method-grid">
       <div class="method-card">
@@ -445,8 +447,8 @@ pre code{background:none;padding:0;color:inherit;}
     <div class="section-label">WHAT IS PUBLISHED</div>
     <h2>Every run is <em>on the record.</em></h2>
     <p class="prose">Every result on this page links to its per-run transcripts: the full turn-by-turn conversation for each
-    task, arm and seed, with the model it executed on and the judge's verdict and reasoning. The assistant and harness
-    under test are the open-source code in the product repo.</p>
+    task, run and setting, with the model it used and the checks that graded it. The assistant and harness
+    under test are open source; the test runner itself is not published.</p>
 
     <p class="prose" style="margin-top:20px;">
       <a class="inline" href="https://github.com/3IVIS/buildaharness/tree/main/packages/aielia">Aielia on GitHub →</a>
@@ -470,7 +472,7 @@ pre code{background:none;padding:0;color:inherit;}
       </div>
       <div class="faq-item">
         <h3>What model are these run on?</h3>
-        <p>Claude Sonnet 5, with Claude Sonnet 5 as the LLM judge. Both ids are named on every transcript page.</p>
+        <p>Claude Sonnet 5. It is named on every transcript page.</p>
       </div>
       <div class="faq-item">
         <h3>How does this relate to the architecture page?</h3>
@@ -486,8 +488,8 @@ pre code{background:none;padding:0;color:inherit;}
     <div class="cta-inner">
       <div class="cta-text">
         <div class="section-label">AIELIA · PUBLIC ALPHA · APACHE 2.0</div>
-        <h2>Run the assistant that <em>measures itself.</em></h2>
-        <p>Aielia ships the harness — and the benchmark that keeps it honest.</p>
+        <h2>Try the assistant <em>yourself.</em></h2>
+        <p>Aielia is open source and runs in your browser with your own AI provider key.</p>
       </div>
       <div class="cta-actions">
         <a class="btn" href="https://myaielia.com/try">Try Aielia →</a>
