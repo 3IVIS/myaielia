@@ -4,6 +4,9 @@
 > [myaielia.com/harness-comparison](https://myaielia.com/harness-comparison),
 > which is the canonical, maintained version — star and release figures there take
 > precedence over this file. Figures below were read on 2026-09-24.
+>
+> **Re-checked 27 Dec 2026.** Some details below are older; where they differ, the comparison page is right.
+> Pi now supports MCP servers and lists many more model providers; its docs name sub-agents and plan mode as things it skips.
 
 Pi (pi.dev) is an open-source, MIT-licensed terminal coding-agent harness created by Mario Zechner and now developed by Earendil Inc. (GitHub organization `earendil-works`, repository `earendil-works/pi`, created 2025-08-09). At the time of writing the repo had ~109,000 stars and the latest release was v0.87.1 (2026-09-22). Tagline: "There are many agent harnesses but this one is yours."
 
@@ -13,7 +16,7 @@ Minimalism by default. Four core tools — `read`, `write`, `edit`, `bash` (opti
 
 ## Deliberately omitted (per pi.dev and the author's write-up)
 
-MCP, sub-agents, permission popups, plan mode, built-in to-dos, background bash. Each is replaceable by an extension, a package, or a convention (e.g. `PLAN.md`, tmux). On permissions the author calls prompts "security theater" once an agent can write and run code; Pi runs unrestricted by default and leaves sandboxing (containers) to the user.
+At the time of the Nov 2025 post: MCP, sub-agents, permission popups, plan mode, built-in to-dos, background bash (MCP has since been added). Each is replaceable by an extension, a package, or a convention (e.g. `PLAN.md`, tmux). On permissions the author calls prompts "security theater" once an agent can write and run code; Pi runs unrestricted by default and leaves sandboxing (containers) to the user.
 
 ## What it does ship
 

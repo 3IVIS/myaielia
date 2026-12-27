@@ -3,6 +3,9 @@
 > **Research notes.** Background for the layer-by-layer mapping on
 > [myaielia.com/harness-comparison](https://myaielia.com/harness-comparison),
 > which is the canonical, maintained version — figures there take precedence over this file.
+>
+> **Re-checked 27 Dec 2026.** Some details below are older; where they differ, the comparison page is right.
+> OpenClaw now stores transcripts in SQLite, keeps Markdown memory files, has sub-agents, a repeated-tool-call guard and an "auto" approval mode with a reviewer model.
 
 OpenClaw (first released as Warelay in November 2025, then renamed Clawdbot, Moltbot and finally OpenClaw in January 2026) is a free and open-source autonomous AI agent built by Austrian developer Peter Steinberger, distributed under the MIT license. It runs locally and connects to an external LLM (Claude, GPT, DeepSeek, or a local model), with messaging apps as its primary interface. As of March 2026 the project had roughly 247,000 GitHub stars and 47,700 forks, with an estimated half a million installs worldwide. On February 14, 2026, Steinberger announced he was joining OpenAI, with future stewardship of OpenClaw moving to a non-profit foundation.
 
@@ -16,7 +19,7 @@ An OpenClaw run — a single serialized "turn" per session — follows this sequ
 4. **Prompt assembly.** The system prompt is built from OpenClaw's base prompt, the skills prompt, bootstrap context, and per-run overrides, with model-specific token limits and compaction reserve enforced.
 5. **Model inference ⇄ tool execution (the loop proper).** The model streams assistant text and tool-call deltas; tool calls are executed and their results fed back to the model; this repeats until the model stops calling tools and produces a final response. Every step streams live as `assistant`, `tool`, and `lifecycle` events.
 6. **Reply shaping.** The final payload is assembled from assistant text, optional reasoning, and inline tool summaries; the silent `NO_REPLY` token is filtered out; duplicate messaging-tool confirmations are removed.
-7. **Persist & emit.** The transcript is written to JSONL under the session write lock; auto-compaction can trigger a retry; a `lifecycle: end` event resolves `agent.wait` and closes out the channel reply.
+7. **Persist & emit.** The transcript is saved; auto-compaction can trigger a retry; a `lifecycle: end` event resolves `agent.wait` and closes out the channel reply.
 
 On its own, this is a conventional ReAct-style tool-calling loop — structurally the same "call model → get tool calls → execute → append results → repeat" pattern used by Claude Code, Hermes, and most other agent harnesses. The loop mechanics are not OpenClaw's differentiator.
 

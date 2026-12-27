@@ -4,6 +4,9 @@
 > [myaielia.com/harness-comparison](https://myaielia.com/harness-comparison),
 > which is the canonical, maintained version — star, release and token-volume figures there
 > take precedence over this file. Figures below were read on 2026-10-06.
+>
+> **Re-checked 27 Dec 2026.** Some details below are older; where they differ, the comparison page is right.
+> Cline announced in December 2026 that it is joining Replit; the open-source apps keep working with your own model provider.
 
 Cline is an autonomous coding agent from Cline Bot Inc., Apache-2.0 licensed (`cline/cline`, created 2024-07-06, ~69,900 stars). It ships as a VS Code extension, a JetBrains plugin, a CLI (latest release cli-v3.0.68 on 2026-10-02), a desktop app and a Node SDK. It works with Claude, GPT, Gemini, Ollama and 200+ other models via OpenRouter and compatible APIs. On OpenRouter's daily view it was #4 at ~914B tokens. It is the ancestor of Roo Code and, through it, Kilo Code's original codebase.
 
@@ -16,9 +19,9 @@ The SDK docs describe the agent loop as "run() or continue() → model request �
 - **Plan / Act.** Plan mode "can read your codebase, run searches, and discuss strategy, but cannot modify any files or execute commands"; Act mode can modify files and run commands. The conversation carries over between modes.
 - **Approvals.** Eight auto-approve categories (read project files, read all files, edit project files, edit all files, execute safe commands, execute all commands, browser, MCP). There is no fixed allowlist: "the model marks each command with a `requires_approval` flag based on the command and arguments". **YOLO mode** "disables all safety checks". In the CLI, `--auto-approve` defaults to `true` (false in ACP editor-integration mode).
 - **Checkpoints.** A shadow Git repository, separate from the project's history, gets a commit after each tool use. Restore Files, Restore Task Only, or Restore Files & Task.
-- **Context.** Auto-compact summarizes near the context limit, reusing the prompt cache; checkpoints can restore pre-summary state; with Focus Chain enabled, todo lists persist across summarizations.
+- **Context.** Auto-compact summarizes near the context limit, reusing the prompt cache; checkpoints can restore pre-summary state.
 - **Rules and memory.** `.clinerules/` or `.cline/rules/` (workspace), global rules in `~/Documents/Cline/Rules`, plus `.cursorrules`, `.windsurfrules` and `AGENTS.md`; conditional rules with `paths:` frontmatter. **Memory Bank is a user-created convention** implemented through a rules file, not a built-in feature.
-- **Subagents.** Spawned automatically or on request for parallel exploration; each has its own context window and token budget, cannot nest, and is read-only (no writes, patches, browser, MCP or web search).
+- **Subagents.** In the CLI and desktop app; each has its own context window. In Act mode they can edit files and run commands, and can start subagents of their own; they do not get MCP tools. Approving the spawn approves what the subagent then does.
 - **Also:** hooks and plugins (via the SDK), MCP, skills, agent teams, cron-based scheduling, `--json` output, `--zen` background sessions.
 - **Compiler/linter awareness.** The README says it "maintains real-time awareness of compiler and linter errors".
 

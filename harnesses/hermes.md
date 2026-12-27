@@ -4,6 +4,9 @@
 > [myaielia.com/harness-comparison](https://myaielia.com/harness-comparison),
 > which is the canonical, maintained version — token-volume and star figures there
 > are refreshed from OpenRouter and GitHub and take precedence over this file.
+>
+> **Re-checked 27 Dec 2026.** Some details below are older; where they differ, the comparison page is right.
+> Hermes also has opt-in file checkpoints with `/rollback`, a "smart" approval mode in which a model judges risky commands (with a hardline blocklist), a Kanban board with task dependencies, and a `/goal` judge with optional quality-gate commands.
 
 Hermes Agent is an open-source AI agent framework built by Nous Research, released under the MIT license in February 2026. By late June 2026 it had roughly 205,000 GitHub stars, and it overtook OpenClaw in mid-May 2026 as the top agent by daily token volume on OpenRouter (around 770 billion tokens/day vs. OpenClaw's 161 billion as of July 2026; 1.65T vs 201B in the 24 Sep 2026 daily view).
 
@@ -36,7 +39,7 @@ Each turn of `run_conversation()` follows this sequence:
 8. Make an interruptible API call.
 9. Parse the response: if it contains tool calls, execute them (single calls run in the main thread; multiple calls run concurrently via a thread pool, except interactive tools like `clarify`, which force sequential execution), append the results, and loop back to step 5. If it's a plain text response, persist the session, flush memory, and return.
 
-Supporting mechanics: an iteration budget (default 500 turns via `agent.max_turns`, with subagents getting their own capped budget via `delegate_task`), automatic fallback to configured backup providers on 429/5xx/401 errors, and compression that flushes memory to disk first, summarizes middle turns, and always keeps the last 20 messages and tool call/result pairs intact.
+Supporting mechanics: an optional iteration budget (`agent.max_turns`, unlimited by default; subagents have their own), automatic fallback to configured backup providers on 429/5xx/401 errors, and compression that flushes memory to disk first, summarizes middle turns, and always keeps the last 20 messages and tool call/result pairs intact.
 
 On its own, this loop is a fairly conventional ReAct-style tool-calling loop — structurally similar to what Claude Code, OpenClaw, and most other agent harnesses do (call model → get tool calls → execute → append results → repeat).
 
@@ -51,8 +54,6 @@ The differentiation isn't in the loop — it's in what's built around it:
 **Always-on, multi-platform reach.** With 25+ messaging platform adapters and a first-class cron scheduler, Hermes is built to be a 24/7 assistant reachable from wherever you already message, rather than a tool tied to an IDE or terminal session.
 
 **Provider-agnostic and cheap to run.** It supports 18+ providers and open-weight models, and people run it on VPS instances costing a few dollars a month. Combined with the MIT license, this removes vendor lock-in and per-seat pricing as adoption barriers.
-
-One head-to-head comparison against Claude Code and OpenClaw across 18 real tasks found Hermes won the majority — attributed specifically to the memory feature, since it was the only one of the three that "remembered last Tuesday."
 
 ## Sources
 

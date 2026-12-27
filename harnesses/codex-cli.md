@@ -4,6 +4,9 @@
 > [myaielia.com/harness-comparison](https://myaielia.com/harness-comparison),
 > which is the canonical, maintained version — star, release and token-volume figures there
 > take precedence over this file. Figures below were read on 2026-10-06.
+>
+> **Re-checked 27 Dec 2026.** Some details below are older; where they differ, the comparison page is right.
+> Latest release on that date: rust-v0.180.0; issue #11626 is still open.
 
 Codex CLI is OpenAI's terminal coding agent, written mostly in Rust and released under Apache-2.0 (`openai/codex`, created 2025-04-13, ~128,000 stars, latest release rust-v0.160.1 on 2026-10-05). It is one surface of a wider Codex product: the same harness also backs the IDE extensions (VS Code, Cursor, Windsurf), a desktop app and Codex Web. On OpenRouter's daily view it was #7 at ~464B tokens.
 
