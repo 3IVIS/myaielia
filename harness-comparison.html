@@ -295,6 +295,9 @@ strong{color:var(--ink);font-weight:600;}
 </style>
 <link rel="stylesheet" href="/assets/site-nav.css">
 <link rel="stylesheet" href="/assets/compare-rotator.css">
+<style>
+@media(max-width:600px){.cmp-table thead tr,.cmp-table tbody tr{display:grid;grid-template-columns:1fr 1fr}.cmp-table tbody td:first-child,.cmp-table thead th:first-child{grid-column:1/-1}}
+</style>
 </head>
 
 <body>
@@ -430,7 +433,7 @@ strong{color:var(--ink);font-weight:600;}
       <div class="chart-title">OpenRouter daily token volume, snapshot of 6 Oct 2026</div>
       <div class="bar-row">
         <div class="bar-label"><span class="dot" style="background:var(--series-hermes);"></span>Hermes Agent</div>
-        <div class="bar-track"><div class="bar-fill" style="width:100%;background:var(--series-hermes);"><span class="bar-val">1.86T/day</span></div></div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%;background:var(--series-hermes);"><span class="bar-val" style="color:#0b0f1a">1.86T/day</span></div></div>
       </div>
       <div class="bar-row">
         <div class="bar-label"><span class="dot" style="background:var(--series-claude);"></span>Claude Code</div>
@@ -438,7 +441,7 @@ strong{color:var(--ink);font-weight:600;}
       </div>
       <div class="bar-row">
         <div class="bar-label"><span class="dot" style="background:var(--series-kilo);"></span>Kilo Code</div>
-        <div class="bar-track"><div class="bar-fill" style="width:52%;background:var(--series-kilo);"><span class="bar-val">968B/day</span></div></div>
+        <div class="bar-track"><div class="bar-fill" style="width:52%;background:var(--series-kilo);"><span class="bar-val" style="color:#0b0f1a">968B/day</span></div></div>
       </div>
       <div class="bar-row">
         <div class="bar-label"><span class="dot" style="background:var(--series-cline);"></span>Cline</div>
@@ -446,7 +449,7 @@ strong{color:var(--ink);font-weight:600;}
       </div>
       <div class="bar-row">
         <div class="bar-label"><span class="dot" style="background:var(--series-codex);"></span>Codex CLI</div>
-        <div class="bar-track"><div class="bar-fill" style="width:25%;background:var(--series-codex);"><span class="bar-val">464B/day</span></div></div>
+        <div class="bar-track"><div class="bar-fill" style="width:25%;background:var(--series-codex);"><span class="bar-val" style="color:#0b0f1a">464B/day</span></div></div>
       </div>
       <div class="bar-row">
         <div class="bar-label"><span class="dot" style="background:var(--series-pi);"></span>Pi</div>
@@ -454,7 +457,7 @@ strong{color:var(--ink);font-weight:600;}
       </div>
       <div class="bar-row">
         <div class="bar-label"><span class="dot" style="background:var(--series-openclaw);"></span>OpenClaw</div>
-        <div class="bar-track"><div class="bar-fill" style="width:11%;background:var(--series-openclaw);"><span class="bar-val">208B/day</span></div></div>
+        <div class="bar-track"><div class="bar-fill" style="width:11%;background:var(--series-openclaw);"><span class="bar-val" style="color:#0b0f1a">208B/day</span></div></div>
       </div>
       <div class="chart-note">Figures from OpenRouter's global app rankings (openrouter.ai/apps), "Today" view read on 6 Oct 2026: Hermes #1, Claude Code #2, Kilo Code #3, Cline #4, Codex #7, Pi #8, OpenClaw #11 (other apps, including omp and Freebuff, rank in between). All seven report through OpenRouter, so this is one comparable metric, but it only counts traffic routed through OpenRouter by apps that opt in to usage tracking — which likely undercounts tools like Claude Code and Codex that are usually run against their vendor's own API — and it says nothing about quality or total usage. OpenRouter doesn't say whether "Today" is a rolling or calendar-day window, and the numbers swing: the 24 Sep read had Hermes at 1.65T and Kilo Code at 483B, and by 27 Dec Pi had moved up to second place. Bars are scaled to Hermes.</div>
     </div>
