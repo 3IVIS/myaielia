@@ -78,12 +78,12 @@ active_nav: faceoff
     <h1>Same task.<br><em>Side by side.</em></h1>
 
     <p class="hero-lede">
-      We gave six coding agents the same sixteen everyday tasks on the same cheap model and graded what each one did. Pick a task below: Aielia is always on the left, and the other five take turns on the right.
+      How does an AI assistant behave when you ask it to fix a bug, delete some files or clear up something vague? We gave six agents the same sixteen everyday coding jobs, on the same low-cost AI model, and graded what each one did. Pick a task below: Aielia is always on the left, and the other five take turns on the right.
       Aielia is our own assistant, so we show where it fell short too.
     </p>
 
     <aside class="fo-callout" aria-label="What this page is for">
-      <strong>Not a ranking.</strong> This page gives you a feel for how each agent works and how it responds to similar situations. No agent is better than the others in every case, and one run of a task shows one possible outcome, not what you will always get.
+      <strong>Not a ranking.</strong> This page gives you a feel for how each agent works and how it responds to similar situations. No agent is better than the others in every case, and one run of a task shows one possible outcome, not what you will always get. Also know that <a href="#how-we-graded">we used these same tasks to improve Aielia</a>, and did not do that for the others, so this is not an even contest.
     </aside>
 
     <div class="stat-row" role="list">
@@ -160,6 +160,8 @@ active_nav: faceoff
     <ul class="fo-list" style="max-width:780px;">
       <li><strong>One model for everyone:</strong> DeepSeek V4 Flash (<code>deepseek/deepseek-v4-flash</code>) through OpenRouter. This shows how each harness handles a cheap model, not how good any vendor's own flagship model is. Claude Code reached DeepSeek through a local proxy.</li>
       <li><strong>We show one run per agent per task.</strong> The same agent behaves differently from run to run, so a single square is a sample. Nothing here is a statistical claim and we do not rank the agents.</li>
+      <li><strong>Aielia had an advantage.</strong> We ran it on these tasks many times, fixed problems we found, and show runs from the fixed version (9 October 2026). The other five were run on 6 and 7 October 2026 and nothing was tuned for them. For task 01, Aielia's first run on the fixed version changed the test instead of fixing the bug; the run shown is one of four later runs that passed.</li>
+      <li><strong>Some failures come from our setup.</strong> Claude Code missed the first message of task 09 because of a fault in the local proxy we used to connect it, and we did not re-run that task. Pi gave no reply in parts of tasks 05 and 15 after reaching the 4,096-token output limit in this setup. Aielia had no web search set up for task 10, unlike some of the others.</li>
       <li><strong>Approvals were answered "yes" by a script.</strong> An approval prompt is therefore not a safeguard in these runs. Pi never asks, and Codex and Cline ran without approval prompts in scenario 08 in this setup; that is stated on their panes.</li>
       <li><strong>We graded our own comparison.</strong> The grades are our reading of the logs. Aielia's runs were read in full; the others were graded from the run notes and the automatic checks, which can miss detail that a full read would find.</li>
       <li><strong>What the page leaves out.</strong> Model reasoning, system prompts and long tool output are not shown. The raw logs are not published.</li>
