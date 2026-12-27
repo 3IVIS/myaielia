@@ -40,7 +40,6 @@ Shell access is opt-in and off by default; file tools are limited to one workspa
 - [Set up Brave Search](https://myaielia.com/setup-brave-search): get a search key and set a monthly usage limit so Aielia can find sources online, in seven steps.
 - [Harness comparison](https://myaielia.com/harness-comparison): Claude Code, Codex CLI, Cline, Hermes Agent, Kilo Code, OpenClaw and Pi compared layer by layer against a harness-first assistant, including what each one lacks (Pi is minimal by design), with references.
 - [Harness architecture](https://myaielia.com/harness-architecture): the 11-layer control loop in detail — world model, control state, verification, recovery and cross-run learning — plus the one-loop proposer with mid-turn steering, the Trajectory Supervisor and the hierarchical goal graph.
-- [Harness evaluation](https://myaielia.com/harness-evaluation): measured results for the Trajectory Supervisor on a purpose-built multi-turn corpus (3 seeds, Claude Sonnet 5): on injected stalls it recovered two tasks, at higher cost. Every run has its own transcript page.
 
 ## Accounts, keys, and privacy
 
@@ -48,4 +47,4 @@ There is no Aielia account. You bring your own key (OpenRouter, Anthropic, OpenA
 
 ## For developers
 
-Aielia is the reference application for Build A Harness: an open-source visual canvas, FlowSpec (a runtime-neutral JSON format), four framework adapters (LangGraph, CrewAI, Mastra, Microsoft Agent Framework), and Langfuse observability. Architecture, the build-your-own guide, framework comparisons, and the published feature-evaluation results live at https://buildaharness.com. Source: https://github.com/3IVIS/buildaharness (assistant in `packages/aielia`).
+Aielia is the reference application for Build A Harness: an open-source visual canvas, FlowSpec (a runtime-neutral JSON format), four framework adapters (LangGraph, CrewAI, Mastra, Microsoft Agent Framework), and Langfuse observability. Architecture, the build-your-own guide, and framework comparisons live at https://buildaharness.com. Source: https://github.com/3IVIS/buildaharness (assistant in `packages/aielia`).
