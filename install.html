@@ -413,7 +413,7 @@ a.lnk{color:var(--accent-ink);}
       <a href="/">Aielia</a><span aria-hidden="true">/</span><span>Install</span>
     </nav>
     <h1>Install Aielia<em> in a few steps.</em></h1>
-    <p class="hero-lede">Pick how you want to run it and follow the steps. macOS and Windows may show a security warning the first time; the steps show what to click.</p>
+    <p class="hero-lede">Run Aielia as a desktop app, in your terminal, or in your browser with nothing to install. Pick one and follow the steps. macOS and Windows may warn you the first time; the steps show what to click. The browser apps are updated most often, so the newest features appear there first.</p>
     <p class="hero-lede" style="font-size:14px">By installing Aielia you agree to the <a href="/terms.html">Terms</a> and acknowledge the <a href="/privacy.html">Privacy Policy</a>.</p>
   </div>
 </section>
@@ -443,7 +443,7 @@ a.lnk{color:var(--accent-ink);}
         <pre>shasum -a 256 aielia-darwin-arm64        # macOS
 sha256sum aielia-linux-x64               # Linux
 Get-FileHash .\aielia-win32-x64.exe      # Windows (PowerShell)</pre>
-        <p>The result must match the <code>.sha256</code> file. Desktop installers don't have published checksums yet.</p>
+        <p>The result must match the <code>.sha256</code> file. Desktop installers have no <code>.sha256</code> file, but GitHub’s <a class="lnk" href="{{ site.data.downloads.desktop.releaseUrl }}">release page</a> shows a SHA-256 next to each one.</p>
       </div>
     </details>
 
@@ -470,7 +470,7 @@ Unblock-File .\aielia-win32-x64.exe                  # Windows</pre>
     <details>
       <summary>Where is my data, and how do I uninstall?</summary>
       <div>
-        <p>Uninstalling never deletes your chats. Delete these folders yourself if you want them gone.</p>
+        <p>Uninstalling never deletes your chats. Delete these folders yourself if you want them gone. To remove a key the desktop app saved, clear it in Settings before you uninstall.</p>
         <p><strong>Terminal:</strong> <code>~/.buildaharness/personal-assistant/</code>. Uninstall by deleting the <code>aielia</code> program (Windows: the <code>%LOCALAPPDATA%\Aielia</code> folder and its PATH entry).</p>
         <p><strong>Desktop:</strong> macOS <code>~/Library/Application Support/com.buildaharness.assistant/</code>; Linux <code>~/.local/share/com.buildaharness.assistant/</code>; Windows <code>%LOCALAPPDATA%\com.buildaharness.assistant\</code>. The desktop app doesn't update itself yet: install a newer release over the old one.</p>
       </div>
@@ -483,7 +483,8 @@ Unblock-File .\aielia-win32-x64.exe                  # Windows</pre>
         <pre>git clone https://github.com/3IVIS/buildaharness
 cd buildaharness
 npm ci
-npm run build:harness &amp;&amp; npm run build:runtime &amp;&amp; npm run build:aielia
+npm run build:harness &amp;&amp; npm run build:runtime
+npm run build:app-node &amp;&amp; npm run build:aielia
 npm run dev:desktop</pre>
       </div>
     </details>
@@ -505,7 +506,7 @@ npm run dev:desktop</pre>
       <div class="cta-text">
         <div class="section-label">AIELIA</div>
         <h2>Installed? <em>Start here.</em></h2>
-        <p>Begin with a simple question, then ask for something serious like sending an email, and watch Aielia stop and ask first. This is an early alpha; read <a class="lnk" href="/how-it-works#quickstart">how it works</a> before turning on file or command access.</p>
+        <p>Begin with a simple question, then give it a job with several steps, such as comparing two options or drafting a message. Anything that changes something waits for your OK. This is an early alpha; read <a class="lnk" href="/how-it-works#quickstart">how it works</a> before turning on file or command access.</p>
       </div>
       <div class="cta-actions">
         <a class="btn" href="/how-it-works">How it works →</a>
