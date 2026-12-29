@@ -16,7 +16,7 @@ Static site for **Aielia**, the open-source AI agent you can hand real work to �
 | `harness-comparison.html`, `harnesses/` | `/harness-comparison` — Claude Code, Codex CLI, Cline, Hermes Agent, Kilo Code, OpenClaw and Pi compared layer by layer; `harnesses/*.md` are the per-harness notes |
 | `install.sh`, `install.ps1`, `aielia-latest.json` | Installers and the product-scoped update manifest (produced by `scripts/generate-aielia-manifest.mjs` in the product repo) |
 | `_includes/` | Shared header and footer templates |
-| `try/` | `/try` — a short page that lets a visitor choose Aielia Chat (`/chat`) or Aielia Write (`/write`). Hand-written |
+| `try/` | `/try` — a short page that lets a visitor choose one of the five apps (Chat, Write, Plan, Routines, Email). Hand-written |
 | `setup-openrouter.html`, `setup-brave-search.html` | Step-by-step key guides; the apps link to them |
 | `chat/` | `/chat` — the hosted browser build of the chat. **Generated** — see below |
 | `write/`, `plan/`, `routines/` | `/write`, `/plan`, `/routines` — hosted browser builds of the other apps. **Generated** — see below |
