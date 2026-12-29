@@ -10,8 +10,9 @@
 // A section is only replaced by a release that has every required file; otherwise the previous section is
 // kept (with a warning), so a half-uploaded release never produces a broken link. Env: GITHUB_TOKEN (optional).
 import fs from 'fs';
+import { assertReleaseUrl } from './release-url.mjs';
 
-const REPO = process.env.AIELIA_REPO || '3IVIS/buildaharness';
+const REPO = '3IVIS/buildaharness';
 const args = process.argv.slice(2);
 const flag = (n, d) => { const i = args.indexOf(n); return i === -1 ? d : args[i + 1]; };
 const OUT = flag('--out', '_data/downloads.json');
@@ -77,6 +78,12 @@ for (const [name, spec] of Object.entries(SECTIONS)) {
     if (prev[name]) { console.warn(`WARNING: no complete published ${spec.prefix}* release; keeping ${prev[name].tag}`); next[name] = prev[name]; }
     else console.warn(`WARNING: no complete published ${spec.prefix}* release and nothing to keep; install.html falls back to the Releases page`);
   }
+}
+
+// Also covers a section kept from the previous file.
+for (const section of Object.values(next)) {
+  assertReleaseUrl(section.releaseUrl);
+  for (const f of Object.values(section.files)) assertReleaseUrl(f.url);
 }
 
 const text = JSON.stringify(next, null, 2) + '\n';
