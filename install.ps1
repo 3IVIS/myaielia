@@ -156,7 +156,7 @@ function Install-Aielia {
   # User-scoped PATH only (never machine-wide); skipped when the directory is already there.
   $userPath = [Environment]::GetEnvironmentVariable('Path', 'User')
   $entries = @()
-  if ($userPath) { $entries = $userPath.Split(';') | Where-Object { $_ } }
+  if ($userPath) { $entries = @($userPath.Split(';') | Where-Object { $_ }) }
   $normalized = $installDir.TrimEnd('\')
   if (-not ($entries | Where-Object { $_.TrimEnd('\') -ieq $normalized })) {
     [Environment]::SetEnvironmentVariable('Path', (($entries + $installDir) -join ';'), 'User')

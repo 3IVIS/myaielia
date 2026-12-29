@@ -52,7 +52,7 @@ jobs:
           else
             echo "::warning::install.sh from $tag is missing or failed its sanity check; left unchanged"
           fi
-          if curl -fsSL "$base/install.ps1" -o /tmp/install.ps1 && grep -q "Install-Aielia" /tmp/install.ps1 && grep -q "aielia-latest.json" /tmp/install.ps1; then
+          if curl -fsSL "$base/install.ps1" -o /tmp/install.ps1 && grep -q "Install-Aielia" /tmp/install.ps1 && grep -qF '$entries = @($userPath.Split' /tmp/install.ps1 && grep -q "aielia-latest.json" /tmp/install.ps1; then
             cp /tmp/install.ps1 install.ps1
           else
             echo "::warning::install.ps1 from $tag is missing or failed its sanity check; left unchanged"
