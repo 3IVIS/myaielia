@@ -12,7 +12,7 @@
 
 ## Ways to run it
 
-- Browser: nothing to install. https://myaielia.com/try offers Chat or Write; the menu beside the title opens the others.
+- Browser: nothing to install. https://myaielia.com/try offers all five apps; the menu beside the title switches between them.
 - Terminal: `curl -fsSL https://myaielia.com/install.sh | sh` (macOS, Linux), `irm https://myaielia.com/install.ps1 | iex` (Windows), or `npx @buildaharness/aielia` with Node.
 - Desktop app: macOS, Windows and Linux. The builds are not code-signed yet.
 
@@ -35,7 +35,7 @@ Shell access is opt-in and off by default; file tools are limited to one workspa
 
 - [How it works](https://myaielia.com/how-it-works): the eleven layers applied to a chat message, the risk gate, the trust boundary, crash resume, the three front ends, and every way to run it.
 - [Install](https://myaielia.com/install): CLI, desktop and browser setup on macOS, Windows and Linux, including how to open the unsigned builds and check a download.
-- [Try it in your browser](https://myaielia.com/try): choose Aielia Chat for multi-step jobs or Aielia Write for an article. Bring your own API key; it stays in your browser.
+- [Try it in your browser](https://myaielia.com/try): choose one of the five apps. Bring your own API key; it stays in your browser.
 - [Set up OpenRouter](https://myaielia.com/setup-openrouter): get a model key, add prepaid credit and cap what the key can spend, in seven steps.
 - [Set up Brave Search](https://myaielia.com/setup-brave-search): get a search key and set a monthly usage limit so Aielia can find sources online, in seven steps.
 - [Harness comparison](https://myaielia.com/harness-comparison): Claude Code, Codex CLI, Cline, Hermes Agent, Kilo Code, OpenClaw and Pi compared layer by layer against a harness-first assistant, including what each one lacks (Pi is minimal by design), with references.
