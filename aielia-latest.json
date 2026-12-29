@@ -1,6 +1,7 @@
 {
   "tag": "aielia-v0.3.17",
   "version": "0.3.17",
+  "minimumVersion": "0.3.15",
   "assets": {
     "darwin-arm64": {
       "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.17/aielia-darwin-arm64",

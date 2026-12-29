@@ -13,14 +13,16 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: '20'
       - name: Fetch versions into _data/versions.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/fetch-versions.mjs
+      - name: Test the refresh scripts
+        run: node --test scripts/*.test.mjs
       # Points aielia-latest.json (what install.sh / install.ps1 / `aielia update` read) at the newest
       # PUBLISHED aielia-v* release, so the one-liner never names a removed or draft release.
       - name: Refresh the aielia install manifest
@@ -34,23 +36,33 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/refresh-downloads.mjs
       # Self-heal: the installers live in 3IVIS/buildaharness (packages/aielia). If anything ever copies an
-      # older or broken copy onto the site (it happened once via a release tag), the next daily run restores
-      # main's version. Each file must pass a sanity check first, so a bad fetch never replaces a good one.
-      - name: Sync installers from buildaharness main
+      # older or broken copy onto the site, the next daily run restores the copy of the CLI release the manifest
+      # names (refreshed above). Never main: a merge there must not reach `curl | sh` users without a release.
+      # Each file must pass a sanity check first, so a bad fetch (or a tag without it) replaces nothing.
+      - name: Sync installers from the latest CLI release tag
         run: |
-          base=https://raw.githubusercontent.com/3IVIS/buildaharness/main/packages/aielia
-          curl -fsSL "$base/install.sh" -o /tmp/install.sh
-          curl -fsSL "$base/install.ps1" -o /tmp/install.ps1
-          sh -n /tmp/install.sh && grep -q "aielia-latest.json" /tmp/install.sh && cp /tmp/install.sh install.sh \
-            || echo "::warning::install.sh from main failed its sanity check; left unchanged"
-          grep -q "Install-Aielia" /tmp/install.ps1 && grep -q "aielia-latest.json" /tmp/install.ps1 && cp /tmp/install.ps1 install.ps1 \
-            || echo "::warning::install.ps1 from main failed its sanity check; left unchanged"
+          tag=$(node -p "require('./aielia-latest.json').tag")
+          if ! printf '%s' "$tag" | grep -Eqx 'aielia-v[0-9]+\.[0-9]+\.[0-9]+'; then
+            echo "::warning::the manifest names no CLI release tag; installers left unchanged"
+            exit 0
+          fi
+          base=https://raw.githubusercontent.com/3IVIS/buildaharness/refs/tags/$tag/packages/aielia
+          if curl -fsSL "$base/install.sh" -o /tmp/install.sh && sh -n /tmp/install.sh && grep -q "aielia-latest.json" /tmp/install.sh; then
+            cp /tmp/install.sh install.sh
+          else
+            echo "::warning::install.sh from $tag is missing or failed its sanity check; left unchanged"
+          fi
+          if curl -fsSL "$base/install.ps1" -o /tmp/install.ps1 && grep -q "Install-Aielia" /tmp/install.ps1 && grep -q "aielia-latest.json" /tmp/install.ps1; then
+            cp /tmp/install.ps1 install.ps1
+          else
+            echo "::warning::install.ps1 from $tag is missing or failed its sanity check; left unchanged"
+          fi
       - name: Commit if changed
         run: |
-          if ! git diff --quiet -- _data/versions.json _data/downloads.json aielia-latest.json install.sh install.ps1 || [ -n "$(git ls-files --others --exclude-standard _data/versions.json _data/downloads.json)" ]; then
+          if ! git diff --quiet -- _data/versions.json _data/downloads.json aielia-latest.json aielia-checksums.json install.sh install.ps1 || [ -n "$(git ls-files --others --exclude-standard _data/versions.json _data/downloads.json)" ]; then
             git config user.name  "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add _data/versions.json _data/downloads.json aielia-latest.json install.sh install.ps1
+            git add _data/versions.json _data/downloads.json aielia-latest.json aielia-checksums.json install.sh install.ps1
             git commit -m "chore: refresh package versions, download links, install manifest and installers [$(date -u '+%Y-%m-%d %H:%M UTC')]"
             git pull --rebase origin main
             git push
