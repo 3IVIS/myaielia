@@ -43,33 +43,33 @@
     }
   },
   "cli": {
-    "tag": "aielia-v0.3.19",
-    "version": "0.3.19",
-    "releaseUrl": "https://github.com/3IVIS/buildaharness/releases/tag/aielia-v0.3.19",
+    "tag": "aielia-v0.3.21",
+    "version": "0.3.21",
+    "releaseUrl": "https://github.com/3IVIS/buildaharness/releases/tag/aielia-v0.3.21",
     "files": {
       "darwin_arm64": {
         "name": "aielia-darwin-arm64",
-        "sizeMB": 113,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.19/aielia-darwin-arm64",
-        "size": 118409376
+        "sizeMB": 114,
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.21/aielia-darwin-arm64",
+        "size": 119919648
       },
       "darwin_x64": {
         "name": "aielia-darwin-x64",
-        "sizeMB": 116,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.19/aielia-darwin-x64",
-        "size": 121906160
+        "sizeMB": 118,
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.21/aielia-darwin-x64",
+        "size": 123421136
       },
       "linux_x64": {
         "name": "aielia-linux-x64",
-        "sizeMB": 125,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.19/aielia-linux-x64",
-        "size": 131009728
+        "sizeMB": 126,
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.21/aielia-linux-x64",
+        "size": 132517056
       },
       "win32_x64": {
         "name": "aielia-win32-x64.exe",
-        "sizeMB": 89,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.19/aielia-win32-x64.exe",
-        "size": 93724160
+        "sizeMB": 91,
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/aielia-v0.3.21/aielia-win32-x64.exe",
+        "size": 95229440
       }
     }
   }
