@@ -1,4 +1,4 @@
-import{b1 as bt}from"./root-Cka9Taw6.js";import{c as vt}from"./commonjs-dynamic-modules-TDtrdbi3.js";var wt={exports:{}};/*!
+import{b2 as bt}from"./root-C6q6LZoX.js";import{c as vt}from"./commonjs-dynamic-modules-TDtrdbi3.js";var wt={exports:{}};/*!
 
 JSZip v3.10.2 - A JavaScript class for generating and reading zip files
 <http://stuartk.com/jszip>
