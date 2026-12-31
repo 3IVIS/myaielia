@@ -84,6 +84,12 @@
       "darwin-x64": "8d49de096afd05f22d126f54dd28055bee550de54f6584097dbd72ac1ed9876e",
       "linux-x64": "06259fd3a7d7476a82c46bcff55f118ac1fbd90a4e4658cb88a550695deb061d",
       "win32-x64": "06f39352bc9f2bac67bd10abc17ccad637488963086107523735e0e83c49f5eb"
+    },
+    "0.3.21": {
+      "darwin-arm64": "f57fa0af7e7f1da7762e8c26186641f791e9d83c7c0a01dfcbf1605f74f24fd6",
+      "darwin-x64": "5ae82c50502b9abfd1d9ed311c6d917fcc2e5a3e7efdd35820f71aeff19be28a",
+      "linux-x64": "4421df5550be0ff2df508daedbf0723e520bd188512cc78d302a49bf1741e2a5",
+      "win32-x64": "96ec183db6d6f5bfbb7a14817a3528f4c5dfe0a5c94984eb645b44d2aa73d21b"
     }
   }
 }
