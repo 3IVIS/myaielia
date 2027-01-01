@@ -1,44 +1,44 @@
 {
   "desktop": {
-    "tag": "desktop-v0.1.20",
-    "version": "0.1.20",
-    "releaseUrl": "https://github.com/3IVIS/buildaharness/releases/tag/desktop-v0.1.20",
+    "tag": "desktop-v0.1.21",
+    "version": "0.1.21",
+    "releaseUrl": "https://github.com/3IVIS/buildaharness/releases/tag/desktop-v0.1.21",
     "files": {
       "appimage": {
-        "name": "Aielia_0.1.20_amd64.AppImage",
+        "name": "Aielia_0.1.21_amd64.AppImage",
         "sizeMB": 84,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.20/Aielia_0.1.20_amd64.AppImage",
-        "size": 88291832
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.21/Aielia_0.1.21_amd64.AppImage",
+        "size": 88320504
       },
       "deb": {
-        "name": "Aielia_0.1.20_amd64.deb",
+        "name": "Aielia_0.1.21_amd64.deb",
         "sizeMB": 10,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.20/Aielia_0.1.20_amd64.deb",
-        "size": 10698286
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.21/Aielia_0.1.21_amd64.deb",
+        "size": 10717482
       },
       "dmg": {
-        "name": "Aielia_0.1.20_universal.dmg",
-        "sizeMB": 17,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.20/Aielia_0.1.20_universal.dmg",
-        "size": 18330949
+        "name": "Aielia_0.1.21_universal.dmg",
+        "sizeMB": 18,
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.21/Aielia_0.1.21_universal.dmg",
+        "size": 18369460
       },
       "exe": {
-        "name": "Aielia_0.1.20_x64-setup.exe",
+        "name": "Aielia_0.1.21_x64-setup.exe",
         "sizeMB": 6,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.20/Aielia_0.1.20_x64-setup.exe",
-        "size": 6724771
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.21/Aielia_0.1.21_x64-setup.exe",
+        "size": 6740816
       },
       "msi": {
-        "name": "Aielia_0.1.20_x64_en-US.msi",
+        "name": "Aielia_0.1.21_x64_en-US.msi",
         "sizeMB": 9,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.20/Aielia_0.1.20_x64_en-US.msi",
-        "size": 8916992
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.21/Aielia_0.1.21_x64_en-US.msi",
+        "size": 8937472
       },
       "rpm": {
-        "name": "Aielia-0.1.20-1.x86_64.rpm",
+        "name": "Aielia-0.1.21-1.x86_64.rpm",
         "sizeMB": 10,
-        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.20/Aielia-0.1.20-1.x86_64.rpm",
-        "size": 10698627
+        "url": "https://github.com/3IVIS/buildaharness/releases/download/desktop-v0.1.21/Aielia-0.1.21-1.x86_64.rpm",
+        "size": 10716695
       }
     }
   },
